@@ -1,0 +1,3240 @@
+This file is a merged representation of the entire codebase, combined into a single document by Repomix.
+
+<file_summary>
+This section contains a summary of this file.
+
+<purpose>
+This file contains a packed representation of the entire repository's contents.
+It is designed to be easily consumable by AI systems for analysis, code review,
+or other automated processes.
+</purpose>
+
+<file_format>
+The content is organized as follows:
+1. This summary section
+2. Repository information
+3. Directory structure
+4. Repository files (if enabled)
+5. Multiple file entries, each consisting of:
+  - File path as an attribute
+  - Full contents of the file
+</file_format>
+
+<usage_guidelines>
+- This file should be treated as read-only. Any changes should be made to the
+  original repository files, not this packed version.
+- When processing this file, use the file path to distinguish
+  between different files in the repository.
+- Be aware that this file may contain sensitive information. Handle it with
+  the same level of security as you would the original repository.
+</usage_guidelines>
+
+<notes>
+- Some files may have been excluded based on .gitignore rules and Repomix's configuration
+- Binary files are not included in this packed representation. Please refer to the Repository Structure section for a complete list of file paths, including binary files
+- Files matching patterns in .gitignore are excluded
+- Files matching default ignore patterns are excluded
+- Files are sorted by Git change count (files with more changes are at the bottom)
+</notes>
+
+</file_summary>
+
+<directory_structure>
+.gitignore
+app/about/code-of-ethics/page.tsx
+app/about/ecosystem/page.tsx
+app/about/governance/page.tsx
+app/about/layout.tsx
+app/about/mission/page.tsx
+app/about/story/page.tsx
+app/about/team/page.tsx
+app/about/values/page.tsx
+app/clinicans/page.tsx
+app/cng-automation/page.tsx
+app/contact-us/page.tsx
+app/favicon.ico
+app/globals.css
+app/intelligentautomation/page.tsx
+app/layout.tsx
+app/news/[slug]/page.tsx
+app/news/page.tsx
+app/page.tsx
+components/clinicans/clinicans-cta.tsx
+components/clinicans/clinicans-hero.tsx
+components/clinicans/features-list.tsx
+components/clinicans/problem-grid.tsx
+components/clinicans/security-section.tsx
+components/cng/cng-hero.tsx
+components/cng/cng-sections.tsx
+components/cng/pain-points.tsx
+components/cng/roadmap.tsx
+components/cng/tech-specs.tsx
+components/contact/contact-form.tsx
+components/contact/contact-info.tsx
+components/cooperation/coop-hero.tsx
+components/home/cng-pilot-video.tsx
+components/home/hero-section.tsx
+components/home/product-bands.tsx
+components/home/tech-strip.tsx
+components/home/worlds-grid.tsx
+components/layout/footer.tsx
+components/layout/header.tsx
+components/layout/root-chrome.tsx
+components/providers/smooth-scroller.tsx
+eslint.config.mjs
+lib/actions/contact.ts
+lib/persian-numbers.ts
+lib/utils.ts
+next.config.ts
+package.json
+postcss.config.mjs
+public/file.svg
+public/globe.svg
+public/next.svg
+public/vercel.svg
+public/window.svg
+README.md
+tailwind.config.ts
+tsconfig.json
+</directory_structure>
+
+<files>
+This section contains the contents of the repository's files.
+
+<file path="app/about/code-of-ethics/page.tsx">
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+    title: "منشور اخلاقی | بارمان محور اسپادانا",
+};
+
+export default function EthicsPage ()
+{
+    return (
+        <article className="space-y-8">
+            <h1 className="text-3xl font-extrabold text-foreground">منشور حرفه‌ای و کد اخلاقی</h1>
+
+            <div className="bg-slate-50 border border-slate-100 rounded-2xl p-6 md:p-8">
+                <ul className="space-y-6">
+                    <li>
+                        <strong className="block text-foreground mb-2 text-base">۱. حفاظت از داده‌ها</strong>
+                        <p className="text-sm text-muted-foreground leading-6">
+                            داده‌های مشتریان ما، امانت مقدس هستند. ما هرگز داده‌های کاربران (به‌ویژه در حوزه سلامت) را
+                            بدون رضایت صریح آن‌ها به طرف ثالث نمی‌فروشیم و از آن‌ها برای مقاصد غیرشفاف استفاده نمی‌کنیم.
+                        </p>
+                    </li>
+                    <li>
+                        <strong className="block text-foreground mb-2 text-base">۲. رقابت سالم</strong>
+                        <p className="text-sm text-muted-foreground leading-6">
+                            ما بر کیفیت محصول خود تکیه می‌کنیم و از تخریب رقبا یا ایجاد انحصار مصنوعی پرهیز داریم.
+                            ما معتقدیم بازار بزرگ است و رقابت باعث پیشرفت ما می‌شود.
+                        </p>
+                    </li>
+                    <li>
+                        <strong className="block text-foreground mb-2 text-base">۳. مسئولیت اجتماعی</strong>
+                        <p className="text-sm text-muted-foreground leading-6">
+                            در پروژه‌های ملی (مانند CNG)، اولویت ما "منافع ملی" و "ایمنی مردم" است، حتی اگر با منافع کوتاه‌مدت تجاری در تضاد باشد.
+                        </p>
+                    </li>
+                </ul>
+            </div>
+        </article>
+    );
+}
+</file>
+
+<file path="app/about/ecosystem/page.tsx">
+import type { Metadata } from "next";
+import { Network } from "lucide-react";
+
+export const metadata: Metadata = {
+    title: "اکوسیستم همکاری | بارمان محور اسپادانا",
+};
+
+export default function EcosystemPage ()
+{
+    return (
+        <article className="space-y-8">
+            <h1 className="text-3xl font-extrabold text-foreground">اکوسیستم همکاری</h1>
+
+            <p className="text-muted-foreground leading-7">
+                بارمان یک جزیره نیست؛ ما بخشی از یک شبکه ارزش بزرگتر هستیم. موفقیت ما در گرو تعامل سازنده با
+                بازیگران مختلف این اکوسیستم است.
+            </p>
+
+            <div className="grid sm:grid-cols-2 gap-4 mt-6">
+                { [
+                    "دانشگاه‌ها و مراکز پژوهشی (R&D)",
+                    "شرکت‌های پرداخت الکترونیک (PSP)",
+                    "تأمین‌کنندگان قطعات الکترونیک صنعتی",
+                    "نهادهای رگولاتوری و استاندارد",
+                    "شرکت‌های همکار نرم‌افزاری (Integration Partners)",
+                    "شتاب‌دهنده‌ها و صندوق‌های سرمایه‌گذاری"
+                ].map( ( item, i ) => (
+                    <div key={ i } className="flex items-center gap-3 p-4 border border-border rounded-xl hover:bg-slate-50 transition-colors">
+                        <Network className="w-5 h-5 text-emerald-500" />
+                        <span className="text-sm font-medium text-foreground">{ item }</span>
+                    </div>
+                ) ) }
+            </div>
+        </article>
+    );
+}
+</file>
+
+<file path="app/about/governance/page.tsx">
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+    title: "حاکمیت شرکتی | بارمان محور اسپادانا",
+};
+
+export default function GovernancePage ()
+{
+    return (
+        <article className="space-y-8">
+            <h1 className="text-3xl font-extrabold text-foreground">حاکمیت شرکتی</h1>
+
+            <div className="prose-farsi text-sm leading-7 text-muted-foreground space-y-4">
+                <p>
+                    بارمان محور اسپادانا خود را متعهد به اصول حکمرانی خوب (Good Governance) می‌داند.
+                    ما معتقدیم که رشد پایدار تنها در سایه ساختارهای شفاف و پاسخگو امکان‌پذیر است.
+                </p>
+
+                <h3 className="text-foreground font-bold text-base mt-6">فرآیند تصمیم‌گیری</h3>
+                <p>
+                    تصمیمات کلان در "هیئت مدیره" و با حضور مشاوران خبره اتخاذ می‌شود. برای تصمیمات فنی،
+                    "شورای معماری" متشکل از ارشدترین مهندسان شرکت، مسئولیت بررسی و تایید را بر عهده دارد تا
+                    اطمینان حاصل شود که بدهی فنی در حداقل ممکن باقی می‌ماند.
+                </p>
+
+                <h3 className="text-foreground font-bold text-base mt-6">مدیریت ریسک</h3>
+                <p>
+                    با توجه به فعالیت در حوزه‌های حساس (انرژی و سلامت)، کمیته مدیریت ریسک به صورت فصلی
+                    تهدیدات سایبری، عملیاتی و قانونی را پایش کرده و پروتکل‌های پیشگیرانه را به‌روزرسانی می‌کند.
+                </p>
+            </div>
+        </article>
+    );
+}
+</file>
+
+<file path="app/about/layout.tsx">
+"use client";
+
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { cn } from "@/lib/utils";
+
+const tabs = [
+    { name: "داستان ما", href: "/about/story" },
+    { name: "مأموریت", href: "/about/mission" },
+    { name: "ارزش‌ها", href: "/about/values" },
+    { name: "تیم راهبر", href: "/about/team" },
+    { name: "حاکمیت شرکتی", href: "/about/governance" },
+    { name: "کد اخلاقی", href: "/about/code-of-ethics" },
+    { name: "اکوسیستم", href: "/about/ecosystem" },
+];
+
+export default function AboutLayout ( {
+    children,
+}: {
+    children: React.ReactNode;
+} )
+{
+    const pathname = usePathname();
+
+    return (
+        <div className="min-h-screen bg-slate-50">
+            {/* About Section Header */ }
+            <div className="bg-white border-b border-border sticky top-20 z-30">
+                <div className="container px-4">
+                    <div className="flex items-center gap-1 overflow-x-auto py-4 no-scrollbar">
+                        { tabs.map( ( tab ) => (
+                            <Link
+                                key={ tab.href }
+                                href={ tab.href }
+                                className={ cn(
+                                    "px-4 py-2 text-xs font-bold rounded-full transition-all whitespace-nowrap",
+                                    pathname === tab.href
+                                        ? "bg-primary text-white shadow-md"
+                                        : "text-muted-foreground hover:bg-secondary/50 hover:text-foreground"
+                                ) }
+                            >
+                                { tab.name }
+                            </Link>
+                        ) ) }
+                    </div>
+                </div>
+            </div>
+
+            <div className="container px-4 py-12 md:py-16">
+                <div className="max-w-3xl mx-auto bg-white rounded-3xl border border-border p-8 md:p-12 shadow-sm">
+                    { children }
+                </div>
+            </div>
+        </div>
+    );
+}
+</file>
+
+<file path="app/about/mission/page.tsx">
+import type { Metadata } from "next";
+import { Target, Lightbulb, Shield } from "lucide-react";
+
+export const metadata: Metadata = {
+    title: "مأموریت ما | بارمان محور اسپادانا",
+};
+
+export default function MissionPage ()
+{
+    return (
+        <article className="space-y-8">
+            <h1 className="text-3xl font-extrabold text-foreground">مأموریت ما</h1>
+
+            <p className="text-lg text-foreground font-medium leading-relaxed border-r-4 border-primary pr-4">
+                "پر کردن شکاف میان عملیات فیزیکی در میدان و تصمیم‌گیری هوشمند در سطح مدیریت."
+            </p>
+
+            <div className="space-y-6 text-sm text-muted-foreground leading-7">
+                <p>
+                    ما در بارمان معتقدیم که فناوری زمانی ارزشمند است که باری از دوش صنعت و جامعه بردارد.
+                    مأموریت ما طراحی زیرساخت‌هایی است که:
+                </p>
+
+                <div className="grid gap-4 mt-6">
+                    <div className="flex gap-4 items-start p-4 bg-slate-50 rounded-xl">
+                        <Shield className="w-6 h-6 text-primary shrink-0 mt-1" />
+                        <div>
+                            <strong className="block text-foreground mb-1">امنیت و پایداری</strong>
+                            زیرساخت‌های حیاتی کشور (انرژی، سلامت) را در برابر خطا و تهدید مقاوم کند.
+                        </div>
+                    </div>
+
+                    <div className="flex gap-4 items-start p-4 bg-slate-50 rounded-xl">
+                        <Lightbulb className="w-6 h-6 text-primary shrink-0 mt-1" />
+                        <div>
+                            <strong className="block text-foreground mb-1">شفافیت داده</strong>
+                            جریان اطلاعات را از سنسور تا سرور، بدون دستکاری و با دقت بالا تضمین کند.
+                        </div>
+                    </div>
+
+                    <div className="flex gap-4 items-start p-4 bg-slate-50 rounded-xl">
+                        <Target className="w-6 h-6 text-primary shrink-0 mt-1" />
+                        <div>
+                            <strong className="block text-foreground mb-1">بومی‌سازی دانش</strong>
+                            وابستگی فناورانه کشور را در لایه‌های حساس کنترل صنعتی و نرم‌افزار کاهش دهد.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </article>
+    );
+}
+</file>
+
+<file path="app/about/story/page.tsx">
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+    title: "داستان ما | بارمان محور اسپادانا",
+};
+
+export default function StoryPage ()
+{
+    return (
+        <article className="space-y-6">
+            <span className="text-primary text-xs font-bold tracking-wider">داستان شکل‌گیری</span>
+            <h1 className="text-3xl md:text-4xl font-extrabold text-foreground leading-tight">
+                از میدان عملیات تا <br className="md:hidden" />
+                <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-blue-400">
+                    معماری سیستم‌های هوشمند
+                </span>
+            </h1>
+
+            <div className="prose-farsi space-y-6 text-sm md:text-base text-muted-foreground leading-8">
+                <p>
+                    داستان بارمان محور اسپادانا از پشت میز یک شرکت نرم‌افزاری شروع نشد؛ بلکه از دل میدان واقعی و
+                    چالش‌های روزمره مدیریت جایگاه‌های سوخت آغاز شد. بنیان‌گذاران شرکت، سال‌ها تجربه مستقیم در
+                    اداره و سرپرستی جایگاه‌های CNG داشتند و از نزدیک با مشکلات ایمنی، هدررفت منابع و فقدان داده‌های
+                    قابل‌اتکا دست‌وپنج نرم می‌کردند.
+                </p>
+                <p>
+                    با ابلاغ طرح ملی هوشمندسازی جایگاه‌های سوخت در سال ۱۳۹۷، ما تصمیم گرفتیم به جای استفاده از
+                    راهکارهای وارداتی که با شرایط بومی سازگار نبودند، آستین بالا بزنیم. نتیجه این تصمیم، تولد
+                    <strong>سامانه ICTS</strong> بود؛ نخستین پلتفرم کاملاً بومی که سخت‌افزار صنعتی و نرم‌افزار
+                    مدیریتی را در یک کل واحد ترکیب می‌کرد.
+                </p>
+                <p>
+                    موفقیت در این آزمون سخت صنعتی، اعتمادبه‌نفس ما را برای ورود به حوزه‌های پیچیده‌تر بالا برد.
+                    ما متوجه شدیم که "مدیریت دارایی‌های حیاتی" و "تصمیم‌سازی مبتنی بر داده" حلقه‌های گمشده در
+                    بسیاری از صنایع ایران هستند. همین بینش، ما را به سمت حوزه سلامت و خلق پلتفرم <strong>Clinicans</strong> هدایت کرد.
+                </p>
+                <p>
+                    امروز، بارمان دیگر فقط یک شرکت فنی نیست؛ یک شریک استراتژیک برای سازمان‌هایی است که می‌خواهند
+                    از "مدیریت سنتی" به "حکمرانی داده‌محور" کوچ کنند.
+                </p>
+            </div>
+        </article>
+    );
+}
+</file>
+
+<file path="app/about/team/page.tsx">
+import type { Metadata } from "next";
+import { Users } from "lucide-react";
+
+export const metadata: Metadata = {
+    title: "تیم راهبر | بارمان محور اسپادانا",
+};
+
+export default function TeamPage ()
+{
+    return (
+        <article className="space-y-8">
+            <h1 className="text-3xl font-extrabold text-foreground">تیم راهبر</h1>
+
+            <div className="bg-primary/5 p-6 rounded-2xl flex items-start gap-4">
+                <Users className="w-8 h-8 text-primary shrink-0" />
+                <p className="text-sm text-foreground leading-7">
+                    تیم بارمان ترکیبی از تجربه موی سپیدان صنعت و انرژی جوانی نخبگان دانشگاهی است.
+                    ما متخصصانی در حوزه‌های الکترونیک، نرم‌افزار، هوش مصنوعی و مدیریت استراتژیک را گرد هم آورده‌ایم.
+                </p>
+            </div>
+
+            <div className="space-y-6">
+                <h2 className="text-xl font-bold text-foreground">ساختار سازمانی</h2>
+                <p className="text-sm text-muted-foreground leading-7">
+                    ساختار ما بر اساس چابکی (Agility) و تخصص‌گرایی بنا شده است. تیم‌های محصول (مانند ICTS و Clinicans)
+                    استقلال عمل بالایی دارند، در حالی که تیم "هسته فناوری" (Core Tech) وظیفه توسعه زیرساخت‌های مشترک
+                    پلتفرم WIT را بر عهده دارد.
+                </p>
+                <ul className="list-disc list-inside space-y-2 text-sm text-muted-foreground marker:text-primary">
+                    <li>واحد تحقیق و توسعه (R&D) سخت‌افزار</li>
+                    <li>واحد توسعه نرم‌افزار و پلتفرم ابری</li>
+                    <li>واحد عملیات و استقرار میدانی</li>
+                    <li>واحد بازرگانی و توسعه بازار</li>
+                </ul>
+            </div>
+        </article>
+    );
+}
+</file>
+
+<file path="app/about/values/page.tsx">
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+    title: "ارزش‌های محوری | بارمان محور اسپادانا",
+};
+
+const values = [
+    { title: "واقعیت‌محوری", desc: "ما عاشق فناوری هستیم، اما نه به قیمت نادیده گرفتن واقعیت‌های میدان. راهکارهای ما باید در عمل کار کنند، نه فقط در پاورپوینت." },
+    { title: "بومی‌سازی عمیق", desc: "ما کپی نمی‌کنیم. ما از پایه مهندسی می‌کنیم تا بر تکنولوژی مسلط باشیم و بتوانیم آن را پشتیبانی و توسعه دهیم." },
+    { title: "شفافیت رادیکال", desc: "چه در کدنویسی و چه در قراردادها، ما چیزی برای پنهان کردن نداریم. اعتماد مشتری، بزرگترین سرمایه ماست." },
+    { title: "ایمنی مقدم بر سرعت", desc: "در صنایعی که ما کار می‌کنیم (مانند گاز و سلامت)، خطا می‌تواند فاجعه‌بار باشد. ما هیچگاه کیفیت و ایمنی را فدای سرعت توسعه نمی‌کنیم." },
+];
+
+export default function ValuesPage ()
+{
+    return (
+        <article className="space-y-8">
+            <h1 className="text-3xl font-extrabold text-foreground">ارزش‌های محوری</h1>
+            <p className="text-muted-foreground">قطب‌نمای اخلاقی و حرفه‌ای ما در تمامی تصمیم‌گیری‌ها.</p>
+
+            <div className="grid gap-6">
+                { values.map( ( v, i ) => (
+                    <div key={ i } className="border-r-2 border-primary/20 pr-6 py-2">
+                        <h3 className="text-lg font-bold text-foreground mb-2">{ v.title }</h3>
+                        <p className="text-sm text-muted-foreground leading-7">{ v.desc }</p>
+                    </div>
+                ) ) }
+            </div>
+        </article>
+    );
+}
+</file>
+
+<file path="app/clinicans/page.tsx">
+import type { Metadata } from "next";
+import ClinicansHero from "@/components/clinicans/clinicans-hero";
+import ProblemGrid from "@/components/clinicans/problem-grid";
+import FeaturesList from "@/components/clinicans/features-list";
+import SecuritySection from "@/components/clinicans/security-section";
+import ClinicansCTA from "@/components/clinicans/clinicans-cta";
+
+export const metadata: Metadata = {
+    title: "پلتفرم Clinicans | مدیریت هوشمند کلینیک",
+    description: "نرم‌افزار جامع مدیریت کلینیک و مطب. نوبت‌دهی آنلاین، پرونده الکترونیک و مدیریت مالی یکپارچه.",
+};
+
+export default function ClinicansPage ()
+{
+    return (
+        <div className="flex flex-col min-h-screen">
+            <ClinicansHero />
+            <ProblemGrid />
+            <FeaturesList />
+            <SecuritySection />
+            <ClinicansCTA />
+        </div>
+    );
+}
+</file>
+
+<file path="app/cng-automation/page.tsx">
+import type { Metadata } from "next";
+import CngHero from "@/components/cng/cng-hero";
+import PainPoints from "@/components/cng/pain-points";
+import TechSpecs from "@/components/cng/tech-specs";
+import Roadmap from "@/components/cng/roadmap";
+import
+{
+    NationalPlan,
+    SolutionPillars,
+    StrategicBenefits,
+    CollaborationModels,
+    CngFinalCTA
+} from "@/components/cng/cng-sections";
+
+export const metadata: Metadata = {
+    title: "سامانه هوشمند جایگاه‌های CNG (ICTS)",
+    description: "راهکار جامع بومی برای هوشمندسازی، پایش و کنترل جایگاه‌های سوخت گاز طبیعی با تمرکز بر ایمنی و مدیریت داده.",
+};
+
+export default function CngPage ()
+{
+    return (
+        <div className="flex flex-col min-h-screen">
+            <CngHero />
+            <NationalPlan />
+            <PainPoints />
+            <SolutionPillars />
+            <TechSpecs />
+            <StrategicBenefits />
+            <Roadmap />
+            <CollaborationModels />
+            <CngFinalCTA />
+        </div>
+    );
+}
+</file>
+
+<file path="app/contact-us/page.tsx">
+import type { Metadata } from "next";
+import ContactForm from "@/components/contact/contact-form";
+import ContactInfo from "@/components/contact/contact-info";
+
+export const metadata: Metadata = {
+    title: "تماس با ما | بارمان محور اسپادانا",
+    description: "ارتباط با تیم فنی و فروش بارمان محور اسپادانا جهت مشاوره، دمو و همکاری.",
+};
+
+export default function ContactPage ()
+{
+    return (
+        <div className="bg-slate-50 min-h-screen">
+            <div className="bg-white border-b border-border">
+                <div className="container px-4 py-12 md:py-20 text-center">
+                    <h1 className="text-3xl md:text-4xl font-extrabold text-foreground mb-4">تماس با ما</h1>
+                    <p className="text-muted-foreground max-w-xl mx-auto">
+                        ما همیشه آماده شنیدن نظرات، پیشنهادات و درخواست‌های شما هستیم.
+                    </p>
+                </div>
+            </div>
+
+            <div className="container px-4 py-12 -mt-8">
+                <div className="grid lg:grid-cols-12 gap-8 items-start">
+                    {/* Form Section */ }
+                    <div className="lg:col-span-7 order-2 lg:order-1">
+                        <div className="bg-white rounded-3xl border border-border p-6 md:p-8 shadow-sm">
+                            <ContactForm />
+                        </div>
+                    </div>
+
+                    {/* Info Section */ }
+                    <div className="lg:col-span-5 order-1 lg:order-2">
+                        <ContactInfo />
+                    </div>
+                </div>
+            </div>
+        </div>
+    );
+}
+</file>
+
+<file path="app/intelligentautomation/page.tsx">
+import type { Metadata } from "next";
+import Link from "next/link";
+import CoopHero from "@/components/cooperation/coop-hero";
+import { Handshake, Zap, Shield, Cpu, ArrowLeft } from "lucide-react";
+
+export const metadata: Metadata = {
+    title: "همکاری و سرمایه‌گذاری | پلتفرم WIT",
+    description: "فرصت‌های سرمایه‌گذاری و همکاری استراتژیک بر بستر پلتفرم هوشمند WIT بارمان محور اسپادانا.",
+};
+
+const areas = [
+    { icon: Zap, title: "انرژی و نیرو", desc: "مدیریت مصرف و هوشمندسازی شبکه توزیع" },
+    { icon: Handshake, title: "سلامت و درمان", desc: "توسعه ماژول‌های تخصصی پرونده الکترونیک" },
+    { icon: Cpu, title: "صنعت ۴.۰", desc: "اتوماسیون خطوط و مانیتورینگ صنعتی" },
+    { icon: Shield, title: "شهر هوشمند", desc: "زیرساخت‌های شهری و حمل‌ونقل عمومی" },
+];
+
+export default function CooperationPage ()
+{
+    return (
+        <div className="flex flex-col min-h-screen">
+            <CoopHero />
+
+            {/* Value Proposition */ }
+            <section className="py-20 bg-white">
+                <div className="container px-4">
+                    <div className="grid md:grid-cols-2 gap-12 items-center">
+                        <div className="space-y-6 text-right">
+                            <h2 className="text-3xl font-bold text-foreground">چرا بارمان شریک مطمئنی است؟</h2>
+                            <p className="text-muted-foreground leading-8">
+                                ما برخلاف استارتاپ‌های نرم‌افزاری صرف، ریشه در سخت‌افزار و صنعت داریم.
+                                پلتفرم WIT حاصل سال‌ها تجربه در محیط‌های عملیاتی خشن (مانند جایگاه‌های سوخت) است
+                                که پایداری و امنیت آن در عمل اثبات شده است.
+                            </p>
+                            <ul className="space-y-3">
+                                <li className="flex items-center gap-3 text-sm text-foreground">
+                                    <span className="w-2 h-2 bg-primary rounded-full" />
+                                    مالکیت کامل کدهای منبع و نقشه‌های سخت‌افزاری
+                                </li>
+                                <li className="flex items-center gap-3 text-sm text-foreground">
+                                    <span className="w-2 h-2 bg-primary rounded-full" />
+                                    تیم فنی مسلط به Full-Stack IoT (از سنسور تا سرور)
+                                </li>
+                                <li className="flex items-center gap-3 text-sm text-foreground">
+                                    <span className="w-2 h-2 bg-primary rounded-full" />
+                                    انعطاف‌پذیری در مدل‌های همکاری (JV، لایسنس، پروژه)
+                                </li>
+                            </ul>
+                        </div>
+                        <div className="bg-slate-50 rounded-3xl p-8 border border-border">
+                            <h3 className="font-bold text-lg mb-6">حوزه‌های اولویت‌دار برای توسعه</h3>
+                            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                { areas.map( ( area, i ) => (
+                                    <div key={ i } className="bg-white p-4 rounded-xl border border-border/60 hover:border-primary/40 transition-colors">
+                                        <area.icon className="w-6 h-6 text-primary mb-3" />
+                                        <div className="font-bold text-sm mb-1">{ area.title }</div>
+                                        <div className="text-xs text-muted-foreground">{ area.desc }</div>
+                                    </div>
+                                ) ) }
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            {/* Models */ }
+            <section className="py-20 bg-slate-50 border-t border-border">
+                <div className="container px-4 text-center">
+                    <h2 className="text-3xl font-bold text-foreground mb-12">مدل‌های همکاری</h2>
+                    <div className="grid md:grid-cols-3 gap-8">
+                        <div className="bg-white p-8 rounded-3xl border border-border shadow-sm hover:-translate-y-1 transition-transform">
+                            <h3 className="text-xl font-bold text-primary mb-4">سرمایه‌گذاری (VC)</h3>
+                            <p className="text-sm text-muted-foreground leading-7">
+                                ورود به عنوان سهام‌دار جهت تسریع رشد محصولات فعلی (Clinicans/ICTS) و فتح بازارهای منطقه.
+                            </p>
+                        </div>
+                        <div className="bg-white p-8 rounded-3xl border border-border shadow-sm hover:-translate-y-1 transition-transform">
+                            <h3 className="text-xl font-bold text-primary mb-4">سرمایه‌گذاری مشترک (JV)</h3>
+                            <p className="text-sm text-muted-foreground leading-7">
+                                تأمین زیرساخت فنی از ما، دانش بازار و عملیات از شما برای خلق یک محصول جدید در صنعت هدف.
+                            </p>
+                        </div>
+                        <div className="bg-white p-8 rounded-3xl border border-border shadow-sm hover:-translate-y-1 transition-transform">
+                            <h3 className="text-xl font-bold text-primary mb-4">پروژه‌های کلان (B2G)</h3>
+                            <p className="text-sm text-muted-foreground leading-7">
+                                اجرای پروژه‌های ملی هوشمندسازی با مدل‌های BOT یا BOO در کنار پیمانکاران بزرگ صنعتی.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div className="mt-16">
+                        <Link
+                            href="/contact-us?subject=Cooperation"
+                            className="inline-flex items-center gap-2 rounded-xl bg-primary px-8 py-4 text-sm font-bold text-white shadow-soft-lg hover:bg-primary/90 transition-all"
+                        >
+                            شروع گفتگو
+                            <ArrowLeft className="w-4 h-4" />
+                        </Link>
+                    </div>
+                </div>
+            </section>
+        </div>
+    );
+}
+</file>
+
+<file path="app/news/[slug]/page.tsx">
+// app/news/[slug]/page.tsx
+
+import { notFound } from "next/navigation";
+
+export const dynamic = "force-dynamic"; // or "auto" / remove if static
+
+export default async function NewsArticlePage ( {
+    params,
+}: {
+    params: Promise<{ slug: string; }>;
+} )
+{
+    const { slug } = await params;
+
+    // Replace with real data fetching later
+    // const article = await getArticle(slug);
+    // if (!article) notFound();
+
+    return (
+        <article className="container mx-auto max-w-4xl px-6 py-16 text-right">
+            <h1 className="mb-8 text-4xl font-bold text-foreground">
+                خبر: { slug }
+            </h1>
+            <p className="text-lg text-muted-foreground">
+                محتوای خبر با slug: <code className="rounded bg-secondary px-2 py-1 text-sm">{ slug }</code> اینجا نمایش داده می‌شود.
+            </p>
+            <p className="mt-6 text-muted-foreground">
+                این صفحه به درستی از قابلیت‌های Next.js 15 استفاده می‌کند و params به صورت async دریافت می‌شود.
+            </p>
+        </article>
+    );
+}
+</file>
+
+<file path="app/news/page.tsx">
+import type { Metadata } from "next";
+import Link from "next/link";
+import { toPersianDigits } from "@/lib/persian-numbers";
+
+export const metadata: Metadata = {
+    title: "اخبار و مقالات | بارمان محور اسپادانا",
+    description: "آخرین رویدادها، مقالات تخصصی و اخبار شرکت بارمان محور اسپادانا.",
+};
+
+// Dummy Data for now
+const news = [
+    {
+        slug: "cng-pilot-success",
+        title: "موفقیت پایلوت سامانه ICTS در اصفهان",
+        date: "۱۴۰۲/۱۰/۱۵",
+        cat: "پروژه‌ها",
+        excerpt: "سامانه هوشمند جایگاه‌های CNG با موفقیت در سه جایگاه منتخب اصفهان تست و تحویل شد."
+    },
+    {
+        slug: "clinicans-launch",
+        title: "رونمایی از نسخه ۲.۰ پلتفرم کلینیکانز",
+        date: "۱۴۰۲/۰۹/۰۱",
+        cat: "محصولات",
+        excerpt: "قابلیت‌های جدید شامل باشگاه مشتریان هوشمند و اتصال به درگاه‌های پرداخت اضافه شد."
+    },
+    {
+        slug: "knowledge-base",
+        title: "بارمان محور؛ شرکت دانش‌بنیان برتر",
+        date: "۱۴۰۲/۰۸/۲۰",
+        cat: "افتخارات",
+        excerpt: "انتخاب شرکت به عنوان فناور برتر استان در حوزه اینترنت اشیاء صنعتی."
+    }
+];
+
+export default function NewsIndex ()
+{
+    return (
+        <div className="container py-16 px-4">
+            <div className="text-center mb-16">
+                <h1 className="text-3xl font-bold text-foreground mb-4">اخبار و تازه‌ها</h1>
+                <p className="text-muted-foreground">روایت مسیر رشد و توسعه فناوری‌های بارمان</p>
+            </div>
+
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                { news.map( ( item, i ) => (
+                    <Link key={ i } href={ `/news/${ item.slug }` } className="group block bg-white rounded-2xl border border-border overflow-hidden hover:shadow-soft-lg transition-all">
+                        <div className="h-48 bg-secondary/30 relative">
+                            {/* Placeholder for image */ }
+                            <div className="absolute inset-0 flex items-center justify-center text-muted-foreground/30 text-4xl font-bold">
+                                News Image
+                            </div>
+                        </div>
+                        <div className="p-6">
+                            <div className="flex items-center justify-between mb-3">
+                                <span className="text-xs font-medium text-primary bg-primary-soft px-2 py-1 rounded-md">
+                                    { item.cat }
+                                </span>
+                                <span className="text-xs text-muted-foreground">{ toPersianDigits( item.date ) }</span>
+                            </div>
+                            <h3 className="text-lg font-bold text-foreground mb-3 group-hover:text-primary transition-colors">
+                                { item.title }
+                            </h3>
+                            <p className="text-sm text-muted-foreground leading-6 line-clamp-3">
+                                { item.excerpt }
+                            </p>
+                        </div>
+                    </Link>
+                ) ) }
+            </div>
+        </div>
+    );
+}
+</file>
+
+<file path="components/clinicans/clinicans-cta.tsx">
+import Link from "next/link";
+import { Check } from "lucide-react";
+
+export default function ClinicansCTA ()
+{
+    const steps = [
+        "گفت‌وگوی اولیه و نیازسنجی کلینیک شما",
+        "تنظیم و شخصی‌سازی پنل مدیریت",
+        "آموزش پرسنل و شروع استفاده"
+    ];
+
+    return (
+        <section className="py-24 bg-white border-t border-border">
+            <div className="container px-4">
+                <div className="max-w-5xl mx-auto rounded-3xl bg-primary text-white overflow-hidden shadow-2xl relative">
+                    {/* Abstract BG */ }
+                    <div className="absolute top-0 right-0 w-96 h-96 bg-white/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2" />
+
+                    <div className="relative p-8 md:p-16 grid lg:grid-cols-2 gap-12 items-center">
+                        <div className="space-y-6">
+                            <h2 className="text-3xl md:text-4xl font-bold">شروع همکاری با کلینیکانز</h2>
+                            <p className="text-blue-100 leading-7">
+                                ما فرآیند را ساده کرده‌ایم. بدون نیاز به دانش فنی پیچیده یا سخت‌افزار گران‌قیمت،
+                                کلینیک خود را به سیستم ابری مجهز کنید.
+                            </p>
+                            <div className="space-y-4">
+                                { steps.map( ( step, i ) => (
+                                    <div key={ i } className="flex items-center gap-3">
+                                        <div className="w-6 h-6 rounded-full bg-accent flex items-center justify-center text-white text-xs font-bold">
+                                            { i + 1 }
+                                        </div>
+                                        <span className="text-sm md:text-base font-medium">{ step }</span>
+                                    </div>
+                                ) ) }
+                            </div>
+                        </div>
+
+                        <div className="text-center lg:text-left space-y-4 bg-white/10 rounded-2xl p-8 backdrop-blur-sm border border-white/10">
+                            <h3 className="text-xl font-bold mb-2">آماده تحول هستید؟</h3>
+                            <p className="text-sm text-blue-100 mb-6">
+                                برای دریافت مشاوره رایگان و مشاهده دمو، همین حالا اقدام کنید.
+                            </p>
+                            <Link
+                                href="/contact-us"
+                                className="block w-full py-4 rounded-xl bg-white text-primary font-bold hover:bg-blue-50 transition-colors"
+                            >
+                                درخواست جلسه معرفی
+                            </Link>
+                            <p className="text-[10px] text-blue-200 mt-2">
+                                پاسخگویی در کمتر از ۲۴ ساعت کاری
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    );
+}
+</file>
+
+<file path="components/clinicans/clinicans-hero.tsx">
+"use client";
+
+import Link from "next/link";
+import { ArrowLeft, Activity, Calendar, Users, PieChart } from "lucide-react";
+import { useRef } from "react";
+import { gsap } from "gsap";
+import { useGSAP } from "@gsap/react";
+
+export default function ClinicansHero ()
+{
+    const container = useRef( null );
+
+    useGSAP( () =>
+    {
+        const tl = gsap.timeline( { defaults: { ease: "power3.out" } } );
+
+        tl.fromTo( ".clin-fade",
+            { y: 20, opacity: 0 },
+            { y: 0, opacity: 1, duration: 0.8, stagger: 0.1 }
+        );
+
+        // Dashboard Elements Animation
+        tl.fromTo( ".dash-el",
+            { scale: 0.9, opacity: 0 },
+            { scale: 1, opacity: 1, duration: 0.6, stagger: 0.05 },
+            "-=0.4"
+        );
+    }, { scope: container } );
+
+    return (
+        <section ref={ container } className="relative pt-24 pb-20 md:pt-32 bg-gradient-to-b from-white to-emerald-50/30">
+            <div className="container px-4">
+                <div className="text-center max-w-4xl mx-auto space-y-6 mb-16">
+                    <span className="clin-fade inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 text-xs font-bold tracking-wide border border-emerald-100">
+                        <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
+                        پلتفرم بومی مدیریت هوشمند کلینیک
+                    </span>
+
+                    <h1 className="clin-fade text-4xl md:text-6xl font-extrabold text-foreground leading-[1.3]">
+                        یک پلتفرم، <span className="text-emerald-600">تمام مدیریت کلینیک</span>
+                    </h1>
+
+                    <p className="clin-fade text-lg text-muted-foreground leading-relaxed max-w-2xl mx-auto">
+                        از نوبت‌دهی آنلاین و پرونده الکترونیک تا مدیریت مالی و باشگاه مشتریان.
+                        کلینیکانز آشفتگی را به نظم تبدیل می‌کند تا شما بر درمان تمرکز کنید.
+                    </p>
+
+                    <div className="clin-fade flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
+                        <button className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-xl bg-emerald-600 px-8 py-3.5 text-sm font-bold text-white shadow-lg hover:bg-emerald-700 transition-all hover:-translate-y-0.5">
+                            درخواست دمو رایگان
+                            <ArrowLeft className="w-4 h-4" />
+                        </button>
+                        <button className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-xl border border-border bg-white px-8 py-3.5 text-sm font-bold text-foreground hover:bg-emerald-50 transition-colors">
+                            مشاهده نمونه پنل
+                        </button>
+                    </div>
+                </div>
+
+                {/* Abstract CSS Dashboard Mockup */ }
+                <div className="clin-fade relative max-w-5xl mx-auto rounded-2xl border border-border/60 bg-white/50 backdrop-blur-xl shadow-2xl p-2 md:p-3">
+                    <div className="absolute top-0 left-1/2 -translate-x-1/2 -mt-px w-24 h-1 bg-gradient-to-r from-transparent via-emerald-400 to-transparent" />
+
+                    <div className="bg-slate-50 rounded-xl border border-border overflow-hidden h-[300px] md:h-[500px] relative">
+                        {/* Sidebar */ }
+                        <div className="absolute right-0 top-0 bottom-0 w-16 md:w-64 border-l border-border bg-white p-4 hidden md:flex flex-col gap-4">
+                            <div className="dash-el w-32 h-8 bg-slate-100 rounded-lg mb-4" />
+                            { [ 1, 2, 3, 4, 5 ].map( i => (
+                                <div key={ i } className="dash-el w-full h-10 bg-slate-50 rounded-lg" />
+                            ) ) }
+                        </div>
+
+                        {/* Header */ }
+                        <div className="absolute top-0 right-0 md:right-64 left-0 h-16 border-b border-border bg-white flex items-center justify-between px-6">
+                            <div className="dash-el w-32 h-4 bg-slate-100 rounded" />
+                            <div className="dash-el w-8 h-8 bg-emerald-100 rounded-full" />
+                        </div>
+
+                        {/* Main Content Area */ }
+                        <div className="absolute top-16 right-0 md:right-64 left-0 bottom-0 p-6 grid grid-cols-1 md:grid-cols-3 gap-6 overflow-hidden">
+                            {/* Stats Cards */ }
+                            <div className="dash-el bg-white p-4 rounded-xl border border-border shadow-sm flex flex-col justify-between">
+                                <div className="w-8 h-8 rounded-lg bg-blue-50 text-blue-500 flex items-center justify-center mb-2"><Users size={ 16 } /></div>
+                                <div className="w-16 h-3 bg-slate-100 rounded mb-2" />
+                                <div className="w-24 h-8 bg-slate-200 rounded" />
+                            </div>
+                            <div className="dash-el bg-white p-4 rounded-xl border border-border shadow-sm flex flex-col justify-between">
+                                <div className="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-500 flex items-center justify-center mb-2"><Activity size={ 16 } /></div>
+                                <div className="w-16 h-3 bg-slate-100 rounded mb-2" />
+                                <div className="w-24 h-8 bg-slate-200 rounded" />
+                            </div>
+                            <div className="dash-el bg-white p-4 rounded-xl border border-border shadow-sm flex flex-col justify-between">
+                                <div className="w-8 h-8 rounded-lg bg-amber-50 text-amber-500 flex items-center justify-center mb-2"><Calendar size={ 16 } /></div>
+                                <div className="w-16 h-3 bg-slate-100 rounded mb-2" />
+                                <div className="w-24 h-8 bg-slate-200 rounded" />
+                            </div>
+
+                            {/* Large Chart Area */ }
+                            <div className="dash-el md:col-span-2 bg-white rounded-xl border border-border shadow-sm p-4 relative overflow-hidden">
+                                <div className="flex justify-between items-center mb-6">
+                                    <div className="w-32 h-4 bg-slate-100 rounded" />
+                                    <PieChart className="text-slate-300" size={ 20 } />
+                                </div>
+                                <div className="flex items-end gap-2 h-32 w-full px-2">
+                                    { [ 40, 60, 45, 70, 50, 80, 65, 85 ].map( ( h, i ) => (
+                                        <div key={ i } style={ { height: `${ h }%` } } className="flex-1 bg-emerald-500/80 rounded-t-sm" />
+                                    ) ) }
+                                </div>
+                            </div>
+
+                            {/* List Area */ }
+                            <div className="dash-el bg-white rounded-xl border border-border shadow-sm p-4 space-y-3">
+                                <div className="w-20 h-4 bg-slate-100 rounded mb-2" />
+                                { [ 1, 2, 3 ].map( i => (
+                                    <div key={ i } className="flex items-center gap-3">
+                                        <div className="w-8 h-8 rounded-full bg-slate-100" />
+                                        <div className="w-full h-2 bg-slate-50 rounded" />
+                                    </div>
+                                ) ) }
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    );
+}
+</file>
+
+<file path="components/clinicans/features-list.tsx">
+"use client";
+
+import { useRef } from "react";
+import { gsap } from "gsap";
+import { useGSAP } from "@gsap/react";
+import
+{
+    CalendarCheck, FileText, Wallet, MessageCircle,
+    PieChart, Settings
+} from "lucide-react";
+
+const features = [
+    {
+        icon: CalendarCheck,
+        title: "نوبت‌دهی و پذیرش",
+        items: [ "تقویم هوشمند پزشکان", "نوبت‌دهی آنلاین 24/7", "سیستم یادآوری پیامکی خودکار", "مدیریت لیست انتظار" ]
+    },
+    {
+        icon: FileText,
+        title: "پرونده الکترونیک (EHR)",
+        items: [ "سوابق کامل درمانی و تصاویر", "قلم نوری و نسخه‌نویسی سریع", "فرم‌های رضایت‌نامه دیجیتال", "دسترسی امن با سطوح مختلف" ]
+    },
+    {
+        icon: Wallet,
+        title: "مالی و حسابداری",
+        items: [ "صدور فاکتور و بیمه", "محاسبه خودکار سهم پزشک", "مدیریت هزینه‌های کلینیک", "اتصال به کارت‌خوان (PC-POS)" ]
+    },
+    {
+        icon: MessageCircle,
+        title: "ارتباط با مراجع (CRM)",
+        items: [ "باشگاه مشتریان و وفاداری", "کمپین‌های پیامکی هدفمند", "نظرسنجی خودکار پس از ویزیت", "پیگیری درمان (Follow-up)" ]
+    },
+    {
+        icon: PieChart,
+        title: "هوش تجاری و گزارش‌ها",
+        items: [ "داشبورد مدیریتی زنده", "گزارش عملکرد پرسنل", "تحلیل رفتار مراجعین", "نمودار رشد درآمد ماهانه" ]
+    },
+    {
+        icon: Settings,
+        title: "مدیریت و تنظیمات",
+        items: [ "تعریف خدمات و تعرفه‌ها", "مدیریت چند شعبه‌ای", "سطوح دسترسی کاربران", "پشتیبان‌گیری خودکار ابری" ]
+    }
+];
+
+export default function FeaturesList ()
+{
+    const container = useRef( null );
+
+    useGSAP( () =>
+    {
+        const cards = gsap.utils.toArray<HTMLElement>( ".feat-card" );
+        gsap.from( cards, {
+            scrollTrigger: { trigger: container.current, start: "top 80%" },
+            y: 50,
+            opacity: 0,
+            duration: 0.6,
+            stagger: 0.1
+        } );
+    }, { scope: container } );
+
+    return (
+        <section ref={ container } className="py-20 bg-slate-50">
+            <div className="container px-4">
+                <div className="text-center mb-16">
+                    <h2 className="text-3xl font-bold text-foreground mb-4">ماژول‌های کاربردی کلینیکانز</h2>
+                    <p className="text-muted-foreground">ابزارهایی که برای رشد کلینیک شما طراحی شده‌اند</p>
+                </div>
+
+                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+                    { features.map( ( f, i ) => (
+                        <div key={ i } className="feat-card bg-white rounded-3xl p-8 border border-border/60 hover:border-emerald-200 transition-colors">
+                            <div className="flex items-center gap-4 mb-6">
+                                <div className="w-12 h-12 rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center">
+                                    <f.icon size={ 24 } />
+                                </div>
+                                <h3 className="text-lg font-bold text-foreground">{ f.title }</h3>
+                            </div>
+                            <ul className="space-y-3">
+                                { f.items.map( ( item, idx ) => (
+                                    <li key={ idx } className="flex items-center gap-3 text-sm text-muted-foreground">
+                                        <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
+                                        { item }
+                                    </li>
+                                ) ) }
+                            </ul>
+                        </div>
+                    ) ) }
+                </div>
+            </div>
+        </section>
+    );
+}
+</file>
+
+<file path="components/clinicans/problem-grid.tsx">
+import { UserX, FileWarning, PhoneOff, BarChart2 } from "lucide-react";
+
+const problems = [
+    {
+        role: "مدیران و مالکان",
+        icon: BarChart2,
+        issues: [
+            "عدم دسترسی به گزارش‌های مالی تجمیعی و دقیق",
+            "دشواری در محاسبه پورسانت پزشکان و دستیاران",
+            "نبود دید روشن نسبت به کانال‌های جذب بیمار"
+        ]
+    },
+    {
+        role: "پزشکان و کادر درمان",
+        icon: FileWarning,
+        issues: [
+            "پرونده‌های کاغذی ناقص و گم‌شدن سوابق بیمار",
+            "اتلاف وقت برای نوشتن نسخه‌های تکراری",
+            "عدم هماهنگی با پذیرش در مدیریت صف انتظار"
+        ]
+    },
+    {
+        role: "پذیرش و منشی‌ها",
+        icon: PhoneOff,
+        issues: [
+            "حجم بالای تماس‌های تلفنی برای نوبت‌دهی",
+            "تداخل نوبت‌ها و نارضایتی مراجعین در سالن انتظار",
+            "فراموشی نوبت توسط بیماران (No-Show) و هدررفت زمان"
+        ]
+    },
+    {
+        role: "مراجعان و بیماران",
+        icon: UserX,
+        issues: [
+            "معطلی طولانی در مطب علیرغم وقت قبلی",
+            "عدم دسترسی به سوابق و نسخه‌های قبلی",
+            "تجربه نوبت‌گیری سخت و غیرشفاف"
+        ]
+    }
+];
+
+export default function ProblemGrid ()
+{
+    return (
+        <section className="py-20 container px-4">
+            <div className="text-center mb-16">
+                <h2 className="text-3xl font-bold text-foreground mb-4">چرا مدیریت کلینیک سخت است؟</h2>
+                <p className="text-muted-foreground">چالش‌های روزمره‌ای که انرژی تیم شما را می‌گیرند</p>
+            </div>
+
+            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                { problems.map( ( p, i ) => (
+                    <div key={ i } className="p-6 rounded-2xl bg-white border border-border shadow-sm hover:shadow-md transition-shadow">
+                        <div className="w-12 h-12 rounded-xl bg-rose-50 text-rose-500 flex items-center justify-center mb-4">
+                            <p.icon size={ 24 } />
+                        </div>
+                        <h3 className="font-bold text-foreground mb-4">{ p.role }</h3>
+                        <ul className="space-y-3">
+                            { p.issues.map( ( issue, idx ) => (
+                                <li key={ idx } className="flex items-start gap-2 text-xs text-muted-foreground leading-5">
+                                    <span className="mt-1.5 w-1 h-1 rounded-full bg-rose-400 shrink-0" />
+                                    { issue }
+                                </li>
+                            ) ) }
+                        </ul>
+                    </div>
+                ) ) }
+            </div>
+        </section>
+    );
+}
+</file>
+
+<file path="components/clinicans/security-section.tsx">
+import { ShieldCheck, Lock, Database, Server } from "lucide-react";
+
+export default function SecuritySection ()
+{
+    return (
+        <section className="py-20 border-t border-border">
+            <div className="container px-4">
+                <div className="grid lg:grid-cols-2 gap-16 items-center">
+                    <div className="order-2 lg:order-1 relative">
+                        {/* Simple visual representation of security */ }
+                        <div className="aspect-square max-w-md mx-auto relative">
+                            <div className="absolute inset-0 bg-emerald-100 rounded-full opacity-20 animate-pulse" />
+                            <div className="absolute inset-8 bg-emerald-100 rounded-full opacity-40" />
+                            <div className="absolute inset-0 flex items-center justify-center">
+                                <ShieldCheck className="w-32 h-32 text-emerald-600" />
+                            </div>
+                            {/* Orbiting icons */ }
+                            <div className="absolute top-0 left-1/2 -translate-x-1/2 bg-white p-3 rounded-xl shadow-sm border border-emerald-100">
+                                <Lock className="w-6 h-6 text-emerald-600" />
+                            </div>
+                            <div className="absolute bottom-10 right-0 bg-white p-3 rounded-xl shadow-sm border border-emerald-100">
+                                <Database className="w-6 h-6 text-emerald-600" />
+                            </div>
+                            <div className="absolute bottom-10 left-0 bg-white p-3 rounded-xl shadow-sm border border-emerald-100">
+                                <Server className="w-6 h-6 text-emerald-600" />
+                            </div>
+                        </div>
+                    </div>
+
+                    <div className="order-1 lg:order-2 text-right space-y-6">
+                        <h2 className="text-3xl font-bold text-foreground">امنیت داده و حریم خصوصی</h2>
+                        <p className="text-muted-foreground leading-7">
+                            در کلینیکانز، امنیت اطلاعات بیماران خط قرمز ماست. ما از استانداردهای روز دنیا
+                            برای رمزنگاری و حفاظت از داده‌های حساس پزشکی استفاده می‌کنیم.
+                        </p>
+                        <ul className="space-y-4 mt-4">
+                            { [
+                                "رمزنگاری پیشرفته اطلاعات (End-to-End Encryption)",
+                                "پشتیبان‌گیری خودکار و منظم در سرورهای امن",
+                                "سطوح دسترسی دقیق (Role-Based Access Control)",
+                                "زیرساخت ابری پایدار با آپتایم ۹۹.۹٪"
+                            ].map( ( item, i ) => (
+                                <li key={ i } className="flex items-center gap-3 font-medium text-sm text-foreground/80">
+                                    <ShieldCheck className="w-5 h-5 text-emerald-500" />
+                                    { item }
+                                </li>
+                            ) ) }
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    );
+}
+</file>
+
+<file path="components/cng/cng-hero.tsx">
+"use client";
+
+import Link from "next/link";
+import { FileText, ArrowLeft } from "lucide-react";
+import CngPilotVideo from "@/components/home/cng-pilot-video";
+import { useRef } from "react";
+import { gsap } from "gsap";
+import { useGSAP } from "@gsap/react";
+
+export default function CngHero ()
+{
+    const container = useRef( null );
+
+    useGSAP( () =>
+    {
+        const tl = gsap.timeline( { defaults: { ease: "power3.out" } } );
+        tl.fromTo( ".cng-fade", { y: 20, opacity: 0 }, { y: 0, opacity: 1, stagger: 0.1, duration: 0.8 } );
+    }, { scope: container } );
+
+    return (
+        <section ref={ container } className="relative pt-24 pb-16 md:pt-32 md:pb-20">
+            <div className="container px-4">
+                <div className="grid lg:grid-cols-12 gap-12 items-center">
+                    {/* Text Content */ }
+                    <div className="lg:col-span-6 text-right space-y-6">
+                        <span className="cng-fade inline-block px-3 py-1 rounded-full bg-blue-50 text-primary text-xs font-bold tracking-wide">
+                            سامانه بومی هوشمندسازی جایگاه‌های CNG (ICTS)
+                        </span>
+
+                        <h1 className="cng-fade text-4xl md:text-5xl lg:text-6xl font-extrabold text-foreground leading-[1.3]">
+                            استاندارد جدید <br />
+                            <span className="text-primary">پایش و کنترل جایگاه‌ها</span>
+                        </h1>
+
+                        <p className="cng-fade text-lg text-muted-foreground leading-relaxed">
+                            راهکار جامع و یکپارچه برای مدیریت ایمنی، مالی و فنی جایگاه‌های سوخت گاز طبیعی.
+                            جایگزینی هوشمند برای روش‌های سنتی با تکیه بر دانش بومی.
+                        </p>
+
+                        <div className="cng-fade flex flex-wrap gap-4 pt-4">
+                            <button className="inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-8 py-3 text-sm font-bold text-white shadow-lg hover:bg-primary/90 transition-all hover:-translate-y-0.5">
+                                درخواست دمو
+                                <ArrowLeft className="w-4 h-4" />
+                            </button>
+                            <button className="inline-flex items-center justify-center gap-2 rounded-xl border border-border bg-white px-8 py-3 text-sm font-bold text-foreground hover:bg-secondary transition-colors">
+                                <FileText className="w-4 h-4" />
+                                دانلود کاتالوگ PDF
+                            </button>
+                        </div>
+                    </div>
+
+                    {/* Video Section */ }
+                    <div className="cng-fade lg:col-span-6 w-full">
+                        <div className="relative rounded-3xl p-2 bg-gradient-to-br from-gray-100 to-white border border-white shadow-2xl">
+                            <CngPilotVideo src="/CNG_Station_Automation.mp4" />
+                            {/* Decorative elements */ }
+                            <div className="absolute -z-10 -bottom-6 -right-6 w-32 h-32 bg-primary/10 rounded-full blur-3xl" />
+                            <div className="absolute -z-10 -top-6 -left-6 w-32 h-32 bg-accent/10 rounded-full blur-3xl" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    );
+}
+</file>
+
+<file path="components/cng/cng-sections.tsx">
+import Link from "next/link";
+import { Check, Users, Building2, CreditCard, FlaskConical } from "lucide-react";
+
+// 2.2 National Plan
+export function NationalPlan ()
+{
+    return (
+        <section className="py-16 bg-secondary/20">
+            <div className="container px-4">
+                <div className="max-w-4xl mx-auto text-center space-y-6">
+                    <h2 className="text-2xl md:text-3xl font-bold text-foreground">معرفی طرح ملی هوشمندسازی CNG</h2>
+                    <div className="space-y-4 text-sm md:text-base text-muted-foreground leading-8 text-justify md:text-center">
+                        <p>
+                            بر اساس مصوبه هیئت وزیران در سال ۱۳۹۷، هوشمندسازی جایگاه‌های عرضه گاز طبیعی فشرده (CNG) به یک ضرورت ملی تبدیل شد.
+                            هدف اصلی این طرح، اتصال یکپارچه جایگاه‌ها به سامانه سیمفا (سامانه یکپارچه معاینه فنی ایران) و سامانه اطلاعات خودروهای گازسوز است.
+                        </p>
+                        <p>
+                            این پروژه فراتر از یک بروزرسانی فنی است؛ این یک ضرورت ملی، اخلاقی و فناورانه برای حفظ جان شهروندان و سرمایه‌های ملی است.
+                            جلوگیری از سوخت‌گیری خودروهای فاقد گواهی سلامت، گام اول در ارتقای ایمنی عمومی است.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    );
+}
+
+// 2.4 Solution Pillars
+export function SolutionPillars ()
+{
+    const pillars = [
+        { title: "شناسایی خودروهای ناایمن", desc: "اتصال بلادرنگ به سیمفا و جلوگیری خودکار از سوخت‌گیری خودروهای پرخطر." },
+        { title: "پرداخت الکترونیکی یکپارچه", desc: "حذف پول نقد، شفافیت تراکنش‌ها و تسهیل فرآیند برای شهروندان." },
+        { title: "تقسیم شفاف منابع مالی", desc: "تسهیم آنی وجوه بین ذی‌نفعان (جایگاه‌دار، دولت، شرکت گاز)." },
+        { title: "داده‌برداری و هوش تجاری", desc: "جمع‌آوری بیگ‌دیتا از سراسر کشور برای تصمیم‌سازی کلان." },
+    ];
+
+    return (
+        <section className="py-16 container px-4">
+            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                { pillars.map( ( p, i ) => (
+                    <div key={ i } className="bg-white p-6 rounded-2xl border border-border shadow-sm hover:shadow-md transition-shadow">
+                        <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary mb-4 font-bold">
+                            { i + 1 }
+                        </div>
+                        <h3 className="font-bold text-foreground mb-2">{ p.title }</h3>
+                        <p className="text-xs text-muted-foreground leading-6">{ p.desc }</p>
+                    </div>
+                ) ) }
+            </div>
+        </section>
+    );
+}
+
+// 2.8 Strategic Benefits
+export function StrategicBenefits ()
+{
+    return (
+        <section className="py-16 bg-primary text-white">
+            <div className="container px-4">
+                <h2 className="text-2xl md:text-3xl font-bold mb-10 text-center">مزایای راهبردی اجرای ICTS</h2>
+                <div className="grid md:grid-cols-3 gap-8 text-center md:text-right">
+                    <div className="space-y-3">
+                        <h3 className="text-xl font-bold border-b border-white/20 pb-2">دستاوردهای اقتصادی</h3>
+                        <p className="text-sm text-blue-100 leading-7">
+                            کاهش هدررفت سوخت، شفافیت مالی صددرصدی، افزایش درآمد جایگاه‌ها از طریق مدیریت بهینه و کاهش هزینه‌های تعمیر و نگهداری.
+                        </p>
+                    </div>
+                    <div className="space-y-3">
+                        <h3 className="text-xl font-bold border-b border-white/20 pb-2">دستاوردهای صنعتی</h3>
+                        <p className="text-sm text-blue-100 leading-7">
+                            بومی‌سازی تکنولوژی کنترلر صنعتی، قطع وابستگی به لایسنس‌های خارجی و ایجاد دانش فنی در سطح ملی.
+                        </p>
+                    </div>
+                    <div className="space-y-3">
+                        <h3 className="text-xl font-bold border-b border-white/20 pb-2">دستاوردهای اجتماعی</h3>
+                        <p className="text-sm text-blue-100 leading-7">
+                            ارتقای ایمنی شهروندان، کاهش حوادث انفجار مخازن، بهبود تجربه سوخت‌گیری و اعتماد عمومی به صنعت CNG.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    );
+}
+
+// 2.10 Collaboration Models
+export function CollaborationModels ()
+{
+    const partners = [
+        { icon: Building2, title: "نهادهای حاکمیتی", desc: "وزارت نفت، شرکت ملی پخش و سازمان استاندارد" },
+        { icon: Users, title: "صنف جایگاه‌داران", desc: "بهره‌برداران بخش خصوصی و انجمن‌های صنفی" },
+        { icon: CreditCard, title: "شرکت‌های پرداخت (PSP)", desc: "ارائه راهکارهای پرداخت نوین و تسهیم وجوه" },
+        { icon: FlaskConical, title: "مراکز پژوهشی", desc: "دانشگاه‌ها و مراکز R&D برای توسعه تکنولوژی" },
+    ];
+
+    return (
+        <section className="py-16 container px-4">
+            <h2 className="text-2xl md:text-3xl font-bold text-center mb-10">مدل‌های همکاری</h2>
+            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                { partners.map( ( p, i ) => (
+                    <div key={ i } className="flex flex-col items-center text-center p-6 bg-slate-50 rounded-2xl hover:bg-white hover:shadow-soft-lg transition-all">
+                        <p.icon size={ 32 } className="text-muted-foreground mb-4" />
+                        <h3 className="font-bold text-foreground mb-2">{ p.title }</h3>
+                        <p className="text-xs text-muted-foreground">{ p.desc }</p>
+                    </div>
+                ) ) }
+            </div>
+        </section>
+    );
+}
+
+// 2.11 Final CTA
+export function CngFinalCTA ()
+{
+    return (
+        <section className="py-20 bg-secondary/30 border-t border-border">
+            <div className="container px-4 text-center max-w-3xl mx-auto space-y-6">
+                <h2 className="text-3xl font-bold text-foreground">دعوت به همکاری و استقرار ملی</h2>
+                <p className="text-muted-foreground leading-8">
+                    ما آماده‌ایم تا تجربه و تکنولوژی خود را برای ارتقای سطح ایمنی و هوشمندی شبکه سوخت کشور به اشتراک بگذاریم.
+                    از تمامی ذی‌نفعان دولتی و خصوصی دعوت می‌کنیم برای هم‌افزایی در این مسیر ملی به ما بپیوندند.
+                </p>
+                <div className="pt-4">
+                    <Link
+                        href="/contact-us"
+                        className="inline-flex items-center justify-center rounded-xl bg-primary px-10 py-4 text-base font-bold text-white shadow-xl hover:bg-primary/90 transition-transform hover:scale-105"
+                    >
+                        درخواست جلسه مشترک
+                    </Link>
+                </div>
+            </div>
+        </section>
+    );
+}
+</file>
+
+<file path="components/cng/pain-points.tsx">
+import { AlertTriangle, TrendingUp, ShieldAlert } from "lucide-react";
+
+const pains = [
+    {
+        icon: AlertTriangle,
+        title: "مردم و شهروندان",
+        items: [
+            "نگرانی از ایمنی مخازن و حوادث حین سوخت‌گیری",
+            "تجربه کاربری نامناسب و صف‌های طولانی",
+            "دشواری در فرآیند پرداخت وجه"
+        ],
+        bg: "bg-amber-50",
+        iconColor: "text-amber-600"
+    },
+    {
+        icon: TrendingUp,
+        title: "بهره‌برداران جایگاه",
+        items: [
+            "مدیریت سنتی و دستی با خطای انسانی بالا",
+            "ظرفیت بلااستفاده و عدم بهینه‌سازی فروش",
+            "نبود نظارت لحظه‌ای بر تجهیزات و پرسنل"
+        ],
+        bg: "bg-blue-50",
+        iconColor: "text-blue-600"
+    },
+    {
+        icon: ShieldAlert,
+        title: "صنعت و حاکمیت",
+        items: [
+            "وابستگی به فناوری‌های قدیمی خارجی",
+            "تهدیدات سایبری و عدم امنیت داده",
+            "ناترازی سبد سوخت و هدررفت منابع ملی"
+        ],
+        bg: "bg-rose-50",
+        iconColor: "text-rose-600"
+    }
+];
+
+export default function PainPoints ()
+{
+    return (
+        <section className="py-16 md:py-24 bg-white">
+            <div className="container px-4">
+                <div className="text-center mb-16">
+                    <h2 className="text-3xl font-bold text-foreground mb-4">سه ضلع مسئله (نقاط درد)</h2>
+                    <p className="text-muted-foreground max-w-2xl mx-auto">
+                        چرا روش‌های فعلی دیگر پاسخگو نیستند؟ بررسی چالش‌ها از منظر ذی‌نفعان اصلی
+                    </p>
+                </div>
+
+                <div className="grid md:grid-cols-3 gap-8">
+                    { pains.map( ( pain, idx ) => (
+                        <div key={ idx } className={ `rounded-3xl p-8 border border-border/50 ${ pain.bg } transition-transform hover:-translate-y-1` }>
+                            <div className={ `w-12 h-12 rounded-xl bg-white shadow-sm flex items-center justify-center mb-6 ${ pain.iconColor }` }>
+                                <pain.icon size={ 24 } />
+                            </div>
+                            <h3 className="text-xl font-bold text-foreground mb-4">{ pain.title }</h3>
+                            <ul className="space-y-3">
+                                { pain.items.map( ( item, i ) => (
+                                    <li key={ i } className="flex items-start gap-2 text-sm text-foreground/80">
+                                        <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-current opacity-60" />
+                                        { item }
+                                    </li>
+                                ) ) }
+                            </ul>
+                        </div>
+                    ) ) }
+                </div>
+            </div>
+        </section>
+    );
+}
+</file>
+
+<file path="components/cng/roadmap.tsx">
+"use client";
+
+import { CheckCircle2 } from "lucide-react";
+import { useRef } from "react";
+import { gsap } from "gsap";
+import { useGSAP } from "@gsap/react";
+
+const phases = [
+    { title: "فاز ۱: شناخت میدان و امکان‌سنجی", desc: "بررسی زیرساخت‌های موجود جایگاه و نیازسنجی دقیق فنی." },
+    { title: "فاز ۲: طراحی راهکار و برنامه استقرار", desc: "تدوین نقشه مهندسی، معماری شبکه و زمان‌بندی پروژه." },
+    { title: "فاز ۳: نصب و راه‌اندازی سخت‌افزار", desc: "استقرار کنترلرها، کابل‌کشی صنعتی و نصب سنسورها." },
+    { title: "فاز ۴: راه‌اندازی نرم‌افزار", desc: "نصب Site Software و برقراری ارتباط امن با سرور مرکزی." },
+    { title: "فاز ۵: آموزش و پایلوت عملیاتی", desc: "تست گرم سامانه و آموزش پرسنل و مدیران جایگاه." },
+    { title: "فاز ۶: تعمیم در مقیاس گسترده", desc: "مدیریت تغییر و پیاده‌سازی در تمامی جایگاه‌های هدف." },
+    { title: "فاز ۷: پشتیبانی و نگه‌داری", desc: "مانیتورینگ 24/7، رفع اشکال و به‌روزرسانی مداوم." },
+];
+
+export default function Roadmap ()
+{
+    const container = useRef( null );
+
+    useGSAP( () =>
+    {
+        const items = gsap.utils.toArray<HTMLElement>( ".roadmap-item" );
+        items.forEach( ( item ) =>
+        {
+            gsap.from( item, {
+                scrollTrigger: { trigger: item, start: "top 85%" },
+                opacity: 0, x: 50, duration: 0.6
+            } );
+        } );
+    }, { scope: container } );
+
+    return (
+        <section ref={ container } className="py-20 bg-gradient-to-b from-white to-secondary/30">
+            <div className="container px-4">
+                <div className="text-center mb-16">
+                    <h2 className="text-3xl font-bold text-foreground">مسیر استقرار سامانه ICTS</h2>
+                    <p className="mt-2 text-muted-foreground">یک فرآیند مهندسی شده برای گذار مطمئن به هوشمندسازی</p>
+                </div>
+
+                <div className="max-w-4xl mx-auto relative">
+                    {/* Vertical Line */ }
+                    <div className="absolute right-4 md:right-1/2 top-0 bottom-0 w-0.5 bg-border -translate-x-1/2" />
+
+                    <div className="space-y-8 md:space-y-12">
+                        { phases.map( ( phase, i ) => (
+                            <div key={ i } className="roadmap-item relative flex flex-col md:flex-row gap-8 items-start md:items-center">
+                                {/* Node */ }
+                                <div className="absolute right-4 md:right-1/2 w-4 h-4 bg-primary rounded-full ring-4 ring-white translate-x-1.5 md:translate-x-2 mt-1.5 md:mt-0" />
+
+                                <div className={ `w-full md:w-1/2 pl-8 md:pl-0 ${ i % 2 === 0 ? 'md:text-left md:pr-12' : 'md:text-right md:order-last md:pr-0 md:pl-12' } pr-12` }>
+                                    <div className="bg-white p-5 rounded-2xl shadow-sm border border-border/60 hover:border-primary/40 transition-colors">
+                                        <h3 className="font-bold text-foreground mb-1 text-sm md:text-base flex items-center gap-2 justify-start md:justify-inherit">
+                                            { i % 2 !== 0 && <span className="md:hidden"><CheckCircle2 size={ 16 } className="text-accent" /></span> }
+                                            { phase.title }
+                                            { i % 2 === 0 && <span className="md:hidden"><CheckCircle2 size={ 16 } className="text-accent" /></span> }
+                                        </h3>
+                                        <p className="text-xs md:text-sm text-muted-foreground">{ phase.desc }</p>
+                                    </div>
+                                </div>
+
+                                <div className="hidden md:block md:w-1/2" />
+                            </div>
+                        ) ) }
+                    </div>
+                </div>
+            </div>
+        </section>
+    );
+}
+</file>
+
+<file path="components/cng/tech-specs.tsx">
+"use client";
+
+import { Cpu, Server, Wifi, Shield, Code, Database, Radio, Monitor } from "lucide-react";
+import { useRef } from "react";
+import { gsap } from "gsap";
+import { useGSAP } from "@gsap/react";
+
+const hardware = [
+    { icon: Cpu, title: "کنترلر مرکزی صنعتی", desc: "طراحی مدارهای محافظت‌شده با قابلیت اطمینان بالا" },
+    { icon: Server, title: "ماژول‌های I/O تخصصی", desc: "جمع‌آوری داده از دیسپنسرها و سنسورها" },
+    { icon: Radio, title: "واحد تگ و شناسایی", desc: "RFID Reader جهت شناسایی خودروهای مجاز" },
+    { icon: Wifi, title: "ماژول ارتباطات", desc: "ارتباط امن و چندمسیره با سرور مرکزی" },
+    { icon: Monitor, title: "HMI / رابط محلی", desc: "نمایشگر صنعتی لمسی برای اپراتور" },
+];
+
+const software = [
+    { title: "هسته نرم‌افزاری جایگاه (Site)", desc: "مدیریت بلادرنگ منطق کنترل و ایمنی در لبه" },
+    { title: "سامانه مرکزی و پایگاه داده", desc: "تجمیع داده‌های ملی با معماری Microservices" },
+    { title: "داشبورد مدیریتی تحت‌وب", desc: "گزارش‌گیری زنده، نمودارها و مدیریت کاربران" },
+    { title: "موتور قوانین و آلارم", desc: "تشخیص هوشمند ناهنجاری‌ها و ارسال اعلان" },
+    { title: "لایه یکپارچه‌سازی (API)", desc: "اتصال به سیمفا، سامانه‌های پرداخت و دولت الکترونیک" },
+];
+
+const features = [
+    { icon: Code, title: "میکروکد اختصاصی", desc: "توسعه کامل Firmware توسط تیم بارمان" },
+    { icon: Shield, title: "امنیت و پدافند", desc: "معماری مقاوم در برابر نفوذ و حملات سایبری" },
+    { icon: Database, title: "هوش تجاری (BI)", desc: "تحلیل داده‌های کلان برای تصمیم‌سازی" },
+];
+
+export default function TechSpecs ()
+{
+    const container = useRef( null );
+
+    useGSAP( () =>
+    {
+        gsap.from( ".hw-card", {
+            scrollTrigger: { trigger: "#hardware-grid", start: "top 80%" },
+            y: 30, opacity: 0, stagger: 0.1, duration: 0.6
+        } );
+    }, { scope: container } );
+
+    return (
+        <div ref={ container } className="space-y-24 py-16">
+
+            {/* 2.5 Hardware */ }
+            <section className="container px-4">
+                <div className="mb-10 text-center md:text-right border-r-4 border-primary pr-6">
+                    <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-2">معرفی سخت‌افزار ICTS</h2>
+                    <p className="text-muted-foreground">طراحی صنعتی، مقاوم در برابر نویز و شرایط محیطی سخت جایگاه‌ها</p>
+                </div>
+
+                <div id="hardware-grid" className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
+                    { hardware.map( ( item, i ) => (
+                        <div key={ i } className="hw-card flex flex-col items-center text-center p-6 bg-secondary/20 rounded-2xl border border-border hover:bg-white hover:shadow-md transition-all">
+                            <div className="w-12 h-12 bg-white rounded-xl shadow-sm flex items-center justify-center text-primary mb-4">
+                                <item.icon size={ 24 } />
+                            </div>
+                            <h3 className="text-sm font-bold text-foreground mb-2">{ item.title }</h3>
+                            <p className="text-xs text-muted-foreground leading-5">{ item.desc }</p>
+                        </div>
+                    ) ) }
+                </div>
+            </section>
+
+            {/* 2.6 Software */ }
+            <section className="bg-primary text-white py-16 my-10 rounded-3xl mx-4 lg:mx-auto max-w-7xl shadow-2xl overflow-hidden relative">
+                <div className="absolute top-0 right-0 w-64 h-64 bg-white/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3" />
+
+                <div className="container px-6 md:px-12 grid md:grid-cols-2 gap-12 items-center">
+                    <div className="space-y-8">
+                        <div>
+                            <h2 className="text-3xl font-bold mb-4">اکوسیستم نرم‌افزاری ICTS</h2>
+                            <p className="text-blue-100 leading-relaxed">
+                                نرم‌افزار ما فقط یک رابط کاربری نیست؛ مغز متفکر جایگاه است.
+                                از لایه Embedded در کنترلر تا داشبورد ابری، همه چیز برای پایداری و سرعت طراحی شده است.
+                            </p>
+                        </div>
+                        <ul className="space-y-4">
+                            { software.map( ( sw, i ) => (
+                                <li key={ i } className="flex items-start gap-3">
+                                    <div className="mt-1.5 w-2 h-2 rounded-full bg-accent shadow-[0_0_10px_rgba(16,185,129,0.5)]" />
+                                    <div>
+                                        <strong className="block text-sm md:text-base font-bold">{ sw.title }</strong>
+                                        <span className="text-xs md:text-sm text-blue-200">{ sw.desc }</span>
+                                    </div>
+                                </li>
+                            ) ) }
+                        </ul>
+                    </div>
+
+                    {/* Abstract Software Visualization */ }
+                    <div className="relative h-full min-h-[300px] bg-white/10 rounded-2xl border border-white/20 p-6 flex flex-col justify-center items-center backdrop-blur-sm">
+                        <div className="text-center space-y-2">
+                            <div className="text-4xl font-bold tracking-widest opacity-30">DASHBOARD</div>
+                            <div className="w-full h-px bg-white/30 my-4" />
+                            <div className="grid grid-cols-2 gap-4 opacity-50">
+                                <div className="h-16 bg-white/20 rounded-lg" />
+                                <div className="h-16 bg-white/20 rounded-lg" />
+                                <div className="h-32 bg-white/20 rounded-lg col-span-2" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            {/* 2.7 Key Features Cards */ }
+            <section className="container px-4">
+                <div className="grid md:grid-cols-3 gap-6">
+                    { features.map( ( feat, i ) => (
+                        <div key={ i } className="group relative overflow-hidden rounded-3xl bg-slate-50 border border-slate-100 p-8 hover:bg-white hover:shadow-soft-lg transition-all duration-300">
+                            <div className="mb-4 text-primary group-hover:scale-110 transition-transform duration-300">
+                                <feat.icon size={ 40 } />
+                            </div>
+                            <h3 className="text-xl font-bold text-foreground mb-2">{ feat.title }</h3>
+                            <p className="text-sm text-muted-foreground leading-7">{ feat.desc }</p>
+                            <div className="absolute bottom-0 left-0 w-full h-1 bg-primary scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-right" />
+                        </div>
+                    ) ) }
+                </div>
+            </section>
+        </div>
+    );
+}
+</file>
+
+<file path="components/contact/contact-form.tsx">
+"use client";
+
+import { useFormState, useFormStatus } from "react-dom";
+import { submitContactForm } from "@/lib/actions/contact";
+import { Loader2, Send } from "lucide-react";
+import { useEffect, useRef } from "react";
+import { cn } from "@/lib/utils";
+
+function SubmitButton ()
+{
+    const { pending } = useFormStatus();
+    return (
+        <button
+            type="submit"
+            disabled={ pending }
+            className="w-full flex items-center justify-center gap-2 rounded-xl bg-primary px-6 py-3.5 text-sm font-bold text-white shadow-soft-lg hover:bg-primary/90 disabled:opacity-70 disabled:cursor-not-allowed transition-all"
+        >
+            { pending ? <Loader2 className="w-5 h-5 animate-spin" /> : <Send className="w-5 h-5 ml-1" /> }
+            { pending ? "در حال ارسال..." : "ارسال پیام" }
+        </button>
+    );
+}
+
+export default function ContactForm ()
+{
+    const [ state, formAction ] = useFormState( submitContactForm, { success: false, message: "" } );
+    const formRef = useRef<HTMLFormElement>( null );
+
+    useEffect( () =>
+    {
+        if ( state.success && formRef.current )
+        {
+            formRef.current.reset();
+        }
+    }, [ state.success ] );
+
+    return (
+        <form ref={ formRef } action={ formAction } className="space-y-6">
+            { state.message && (
+                <div className={ cn(
+                    "p-4 rounded-xl text-sm font-medium",
+                    state.success ? "bg-emerald-50 text-emerald-700 border border-emerald-100" : "bg-red-50 text-red-700 border border-red-100"
+                ) }>
+                    { state.message }
+                </div>
+            ) }
+
+            <div className="grid md:grid-cols-2 gap-6">
+                <div className="space-y-2">
+                    <label htmlFor="fullName" className="text-sm font-medium text-foreground">
+                        نام و نام خانوادگی <span className="text-red-500">*</span>
+                    </label>
+                    <input
+                        id="fullName"
+                        name="fullName"
+                        type="text"
+                        className="w-full rounded-xl border border-border bg-slate-50 px-4 py-3 text-sm outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all"
+                        placeholder="مثلاً: علی محمدی"
+                    />
+                    { state.errors?.fullName && (
+                        <p className="text-xs text-red-500">{ state.errors.fullName[ 0 ] }</p>
+                    ) }
+                </div>
+
+                <div className="space-y-2">
+                    <label htmlFor="email" className="text-sm font-medium text-foreground">
+                        ایمیل <span className="text-red-500">*</span>
+                    </label>
+                    <input
+                        id="email"
+                        name="email"
+                        type="email"
+                        dir="ltr"
+                        className="w-full rounded-xl border border-border bg-slate-50 px-4 py-3 text-sm outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all text-left"
+                        placeholder="name@company.com"
+                    />
+                    { state.errors?.email && (
+                        <p className="text-xs text-red-500">{ state.errors.email[ 0 ] }</p>
+                    ) }
+                </div>
+            </div>
+
+            <div className="space-y-2">
+                <label htmlFor="phone" className="text-sm font-medium text-foreground">
+                    شماره تماس (اختیاری)
+                </label>
+                <input
+                    id="phone"
+                    name="phone"
+                    type="tel"
+                    dir="ltr"
+                    className="w-full rounded-xl border border-border bg-slate-50 px-4 py-3 text-sm outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all text-left"
+                    placeholder="0912..."
+                />
+                { state.errors?.phone && (
+                    <p className="text-xs text-red-500">{ state.errors.phone[ 0 ] }</p>
+                ) }
+            </div>
+
+            <div className="space-y-2">
+                <label htmlFor="subject" className="text-sm font-medium text-foreground">
+                    موضوع پیام <span className="text-red-500">*</span>
+                </label>
+                <input
+                    id="subject"
+                    name="subject"
+                    type="text"
+                    className="w-full rounded-xl border border-border bg-slate-50 px-4 py-3 text-sm outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all"
+                    placeholder="مثلاً: درخواست همکاری تجاری"
+                />
+                { state.errors?.subject && (
+                    <p className="text-xs text-red-500">{ state.errors.subject[ 0 ] }</p>
+                ) }
+            </div>
+
+            <div className="space-y-2">
+                <label htmlFor="message" className="text-sm font-medium text-foreground">
+                    متن پیام <span className="text-red-500">*</span>
+                </label>
+                <textarea
+                    id="message"
+                    name="message"
+                    rows={ 5 }
+                    className="w-full rounded-xl border border-border bg-slate-50 px-4 py-3 text-sm outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all"
+                    placeholder="جزئیات درخواست خود را بنویسید..."
+                />
+                { state.errors?.message && (
+                    <p className="text-xs text-red-500">{ state.errors.message[ 0 ] }</p>
+                ) }
+            </div>
+
+            <SubmitButton />
+        </form>
+    );
+}
+</file>
+
+<file path="components/contact/contact-info.tsx">
+import { Mail, MapPin, Phone } from "lucide-react";
+import { toPersianDigits } from "@/lib/persian-numbers";
+
+export default function ContactInfo ()
+{
+    return (
+        <div className="space-y-8">
+            <div>
+                <h3 className="text-lg font-bold text-foreground mb-2">راه‌های ارتباطی</h3>
+                <p className="text-sm text-muted-foreground leading-7">
+                    برای پیگیری سریع‌تر، پیشنهاد می‌کنیم از فرم روبرو استفاده کنید.
+                    همکاران ما در واحد مربوطه پیام شما را بررسی و پاسخ خواهند داد.
+                </p>
+            </div>
+
+            <div className="space-y-4">
+                <div className="flex items-start gap-4 p-4 rounded-2xl border border-border bg-white shadow-sm">
+                    <div className="w-10 h-10 rounded-xl bg-blue-50 text-primary flex items-center justify-center shrink-0">
+                        <MapPin size={ 20 } />
+                    </div>
+                    <div>
+                        <h4 className="font-bold text-sm text-foreground mb-1">نشانی دفتر مرکزی</h4>
+                        <p className="text-xs text-muted-foreground leading-6">
+                            اصفهان، شهرک علمی و تحقیقاتی، ساختمان شیخ‌بهایی، واحد ۲۴۰
+                        </p>
+                    </div>
+                </div>
+
+                <div className="flex items-start gap-4 p-4 rounded-2xl border border-border bg-white shadow-sm">
+                    <div className="w-10 h-10 rounded-xl bg-blue-50 text-primary flex items-center justify-center shrink-0">
+                        <Phone size={ 20 } />
+                    </div>
+                    <div>
+                        <h4 className="font-bold text-sm text-foreground mb-1">تلفن تماس</h4>
+                        <p className="text-xs text-muted-foreground" dir="ltr">
+                            { toPersianDigits( "031-33932450" ) }
+                        </p>
+                    </div>
+                </div>
+
+                <div className="flex items-start gap-4 p-4 rounded-2xl border border-border bg-white shadow-sm">
+                    <div className="w-10 h-10 rounded-xl bg-blue-50 text-primary flex items-center justify-center shrink-0">
+                        <Mail size={ 20 } />
+                    </div>
+                    <div>
+                        <h4 className="font-bold text-sm text-foreground mb-1">پست الکترونیک</h4>
+                        <p className="text-xs text-muted-foreground hover:text-primary transition-colors cursor-pointer">
+                            info@barman-mehvar.ir
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div className="p-6 rounded-2xl bg-secondary/30 border border-secondary text-center">
+                <p className="text-xs text-muted-foreground mb-3">
+                    علاقمند به همکاری تجاری یا سرمایه‌گذاری هستید؟
+                </p>
+                <a href="/intelligentautomation" className="text-sm font-bold text-primary hover:underline">
+                    صفحه فرصت‌های همکاری را ببینید
+                </a>
+            </div>
+        </div>
+    );
+}
+</file>
+
+<file path="components/cooperation/coop-hero.tsx">
+export default function CoopHero ()
+{
+    return (
+        <section className="relative py-20 bg-gradient-to-br from-slate-900 to-slate-800 text-white overflow-hidden">
+            {/* Abstract Background */ }
+            <div className="absolute inset-0 opacity-20">
+                <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-blue-500 rounded-full blur-[120px] mix-blend-screen" />
+                <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-emerald-500 rounded-full blur-[100px] mix-blend-screen" />
+            </div>
+
+            <div className="container px-4 relative z-10 text-center">
+                <span className="inline-block px-3 py-1 rounded-full bg-white/10 border border-white/20 text-xs font-bold mb-6 text-blue-100">
+                    WIT: World Intelligent Technology
+                </span>
+
+                <h1 className="text-3xl md:text-5xl lg:text-6xl font-extrabold mb-6 leading-tight">
+                    سرمایه‌گذاری بر بستر <br />
+                    <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-emerald-400">
+                        فناوری هوشمند جهانی
+                    </span>
+                </h1>
+
+                <p className="max-w-3xl mx-auto text-lg text-slate-300 leading-relaxed mb-10">
+                    پلتفرم WIT هسته‌ی مشترک محصولات بارمان است. زیرساختی ماژولار و توسعه‌پذیر که
+                    ریسک ورود به بازارهای جدید IoT و اتوماسیون را به حداقل می‌رساند.
+                </p>
+
+                <div className="flex flex-wrap justify-center gap-4">
+                    <div className="px-6 py-3 rounded-xl bg-white/5 border border-white/10 backdrop-blur-sm">
+                        <span className="block text-2xl font-bold text-white mb-1">۱۰۰٪</span>
+                        <span className="text-xs text-slate-400">دانش فنی بومی</span>
+                    </div>
+                    <div className="px-6 py-3 rounded-xl bg-white/5 border border-white/10 backdrop-blur-sm">
+                        <span className="block text-2xl font-bold text-white mb-1">۴+</span>
+                        <span className="text-xs text-slate-400">محصول تجاری فعال</span>
+                    </div>
+                    <div className="px-6 py-3 rounded-xl bg-white/5 border border-white/10 backdrop-blur-sm">
+                        <span className="block text-2xl font-bold text-white mb-1">API</span>
+                        <span className="text-xs text-slate-400">معماری باز</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    );
+}
+</file>
+
+<file path="components/home/cng-pilot-video.tsx">
+"use client";
+
+import { useRef, useState, useEffect } from "react";
+import { Play, Pause } from "lucide-react";
+
+export default function CngPilotVideo ( { src }: { src: string; } )
+{
+    const videoRef = useRef<HTMLVideoElement>( null );
+    const [ isPlaying, setIsPlaying ] = useState( false );
+
+    useEffect( () =>
+    {
+        const v = videoRef.current;
+        if ( !v ) return;
+        const updatePlayState = () => setIsPlaying( !v.paused );
+        v.addEventListener( "play", updatePlayState );
+        v.addEventListener( "pause", updatePlayState );
+        return () =>
+        {
+            v.removeEventListener( "play", updatePlayState );
+            v.removeEventListener( "pause", updatePlayState );
+        };
+    }, [] );
+
+    const togglePlay = () =>
+    {
+        if ( !videoRef.current ) return;
+        if ( videoRef.current.paused ) videoRef.current.play();
+        else videoRef.current.pause();
+    };
+
+    return (
+        <div className="relative aspect-video rounded-2xl overflow-hidden shadow-lg bg-black group cursor-pointer" onClick={ togglePlay }>
+            <video
+                ref={ videoRef }
+                src={ src }
+                className="w-full h-full object-cover opacity-80 group-hover:opacity-90 transition-opacity"
+                playsInline
+                preload="metadata"
+            />
+            <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
+                <div className={ `w-14 h-14 rounded-full bg-white/20 backdrop-blur-md flex items-center justify-center text-white transition-transform duration-300 ${ isPlaying ? 'scale-0 opacity-0' : 'scale-100 opacity-100' }` }>
+                    <Play className="w-6 h-6 fill-current ml-1" />
+                </div>
+            </div>
+
+            {/* Label */ }
+            <div className="absolute bottom-4 right-4 bg-black/60 backdrop-blur text-white text-[10px] px-3 py-1 rounded-full pointer-events-none">
+                ویدیو پایلوت جایگاه
+            </div>
+        </div>
+    );
+}
+</file>
+
+<file path="components/home/hero-section.tsx">
+"use client";
+
+import Link from "next/link";
+import { ArrowLeft } from "lucide-react";
+import { useRef } from "react";
+import { gsap } from "gsap";
+import { useGSAP } from "@gsap/react";
+
+export default function HeroSection ()
+{
+    const containerRef = useRef<HTMLDivElement>( null );
+
+    useGSAP( () =>
+    {
+        const tl = gsap.timeline( { defaults: { ease: "power3.out" } } );
+
+        tl.fromTo(
+            ".hero-badge",
+            { y: 20, opacity: 0 },
+            { y: 0, opacity: 1, duration: 0.8 }
+        )
+            .fromTo(
+                ".hero-title",
+                { y: 30, opacity: 0 },
+                { y: 0, opacity: 1, duration: 1, stagger: 0.1 },
+                "-=0.6"
+            )
+            .fromTo(
+                ".hero-desc",
+                { y: 20, opacity: 0 },
+                { y: 0, opacity: 1, duration: 0.8 },
+                "-=0.8"
+            )
+            .fromTo(
+                ".hero-cta",
+                { y: 20, opacity: 0 },
+                { y: 0, opacity: 1, duration: 0.8, stagger: 0.1 },
+                "-=0.6"
+            );
+    }, { scope: containerRef } );
+
+    return (
+        <section ref={ containerRef } className="relative pt-20 pb-16 md:pt-32 md:pb-24 overflow-hidden">
+            {/* Background Decor (Sublime White Glow) */ }
+            <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-4xl h-[500px] bg-primary/5 blur-[120px] rounded-full pointer-events-none -z-10" />
+
+            <div className="container px-4 text-center">
+                {/* Supertitle Badge */ }
+                <div className="flex justify-center mb-6">
+                    <span className="hero-badge inline-flex items-center rounded-full border border-primary/20 bg-primary-soft px-4 py-1.5 text-xs md:text-sm font-medium text-primary">
+                        سامانه‌های بومی هوشمندسازی کسب‌وکار و صنعت
+                    </span>
+                </div>
+
+                {/* Main Title */ }
+                <h1 className="hero-title max-w-4xl mx-auto text-4xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-foreground leading-[1.2]">
+                    هوشمندسازی <span className="text-primary relative inline-block">
+                        دارایی‌های حیاتی
+                        <svg className="absolute w-full h-3 -bottom-1 left-0 text-accent/30 -z-10" viewBox="0 0 100 10" preserveAspectRatio="none">
+                            <path d="M0 5 Q 50 10 100 5" stroke="currentColor" strokeWidth="8" fill="none" />
+                        </svg>
+                    </span>
+                    <br className="hidden md:block" />
+                    <span className="block mt-2 md:mt-4 text-2xl md:text-5xl lg:text-6xl font-bold text-foreground/90">
+                        از انرژی تا سلامت
+                    </span>
+                </h1>
+
+                {/* Subtitle */ }
+                <p className="hero-desc mt-6 md:mt-8 max-w-2xl mx-auto text-base md:text-lg text-muted-foreground leading-relaxed">
+                    شرکت بارمان محور اسپادانا، پیشگام در طراحی و استقرار راهکارهای جامع اتوماسیون صنعتی
+                    و پلتفرم‌های دیجیتال؛ تبدیل داده‌های میدان به تصمیم‌های مدیریتی.
+                </p>
+
+                {/* CTAs */ }
+                <div className="hero-cta mt-8 md:mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <Link
+                        href="/cng-automation"
+                        className="group w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-8 py-3.5 text-sm font-semibold text-white shadow-soft-lg hover:bg-primary/90 transition-all hover:-translate-y-0.5"
+                    >
+                        راهکار هوشمند CNG
+                        <ArrowLeft className="w-4 h-4 transition-transform group-hover:-translate-x-1" />
+                    </Link>
+
+                    <Link
+                        href="/clinicans"
+                        className="w-full sm:w-auto inline-flex items-center justify-center rounded-xl border border-border bg-white px-8 py-3.5 text-sm font-semibold text-foreground hover:bg-secondary/50 transition-colors"
+                    >
+                        پلتفرم Clinicans
+                    </Link>
+                </div>
+            </div>
+        </section>
+    );
+}
+</file>
+
+<file path="components/home/product-bands.tsx">
+import Link from "next/link";
+import { ArrowLeft, CheckCircle2 } from "lucide-react";
+import CngPilotVideo from "./cng-pilot-video";
+
+export default function ProductBands ()
+{
+    return (
+        <section className="container py-12 space-y-16">
+            {/* Band 1: ICTS (CNG) */ }
+            <div className="grid md:grid-cols-12 gap-8 items-center rounded-3xl border border-border bg-white p-6 md:p-10 shadow-sm">
+                <div className="md:col-span-7 space-y-6 text-right">
+                    <div className="inline-flex items-center gap-2 text-xs font-semibold text-primary bg-primary-soft px-3 py-1 rounded-full">
+                        <span className="w-1.5 h-1.5 rounded-full bg-primary animate-pulse" />
+                        سامانه هوشمند ICTS
+                    </div>
+
+                    <h3 className="text-2xl md:text-3xl font-bold text-foreground">
+                        سامانه هوشمند کنترل و مانیتورینگ جایگاه‌های CNG
+                    </h3>
+
+                    <p className="text-sm text-muted-foreground leading-7">
+                        راهکار جامع نظارت لحظه‌ای، ارتقای ایمنی و مدیریت داده در صنعت سوخت.
+                        جایگزینی هوشمند برای روش‌های سنتی با تکیه بر سخت‌افزار صنعتی بومی.
+                    </p>
+
+                    <ul className="space-y-2 text-sm text-foreground/80">
+                        <li className="flex items-center gap-2">
+                            <CheckCircle2 className="w-4 h-4 text-accent" />
+                            شناسایی خودکار خودروهای پرخطر
+                        </li>
+                        <li className="flex items-center gap-2">
+                            <CheckCircle2 className="w-4 h-4 text-accent" />
+                            پایش لحظه‌ای دیسپنسرها و مخازن
+                        </li>
+                        <li className="flex items-center gap-2">
+                            <CheckCircle2 className="w-4 h-4 text-accent" />
+                            داشبورد مدیریتی تحت‌وب برای مدیران
+                        </li>
+                    </ul>
+
+                    <div className="pt-2">
+                        <Link
+                            href="/cng-automation"
+                            className="inline-flex items-center gap-2 text-primary font-bold hover:gap-3 transition-all"
+                        >
+                            مشاهده جزئیات سامانه
+                            <ArrowLeft className="w-4 h-4" />
+                        </Link>
+                    </div>
+                </div>
+
+                <div className="md:col-span-5 w-full">
+                    <CngPilotVideo src="/CNG_Station_Automation.mp4" />
+                </div>
+            </div>
+
+            {/* Band 2: Clinicans */ }
+            <div className="grid md:grid-cols-12 gap-8 items-center rounded-3xl border border-border bg-gradient-to-br from-white to-secondary/30 p-6 md:p-10 shadow-sm">
+                <div className="md:col-span-5 order-2 md:order-1 relative min-h-[250px] bg-slate-100 rounded-2xl border border-border/50 overflow-hidden flex items-center justify-center group">
+                    <div className="text-center p-6">
+                        <div className="text-4xl font-bold text-primary/20 mb-2">Clinicans</div>
+                        <div className="text-sm text-muted-foreground">Dashboards Preview</div>
+                    </div>
+                    {/* Abstract overlay */ }
+                    <div className="absolute inset-0 bg-gradient-to-t from-white/80 to-transparent" />
+                </div>
+
+                <div className="md:col-span-7 order-1 md:order-2 space-y-6 text-right">
+                    <div className="inline-flex items-center gap-2 text-xs font-semibold text-emerald-600 bg-emerald-50 px-3 py-1 rounded-full">
+                        <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
+                        پلتفرم سلامت دیجیتال
+                    </div>
+
+                    <h3 className="text-2xl md:text-3xl font-bold text-foreground">
+                        Clinicans؛ پلتفرم یکپارچه مدیریت کلینیک
+                    </h3>
+
+                    <p className="text-sm text-muted-foreground leading-7">
+                        از نوبت‌دهی تا پرونده الکترونیک و مدیریت مالی. کلینیکانز آشفتگی را به نظم تبدیل می‌کند
+                        و به پزشکان اجازه می‌دهد بر درمان تمرکز کنند.
+                    </p>
+
+                    <div className="pt-2">
+                        <Link
+                            href="/clinicans"
+                            className="inline-flex items-center justify-center rounded-xl border border-border bg-white px-6 py-2.5 text-sm font-medium text-foreground hover:bg-secondary transition-colors"
+                        >
+                            آشنایی با امکانات کلینیکانز
+                        </Link>
+                    </div>
+                </div>
+            </div>
+
+            {/* Band 3: Cooperation */ }
+            <div className="rounded-3xl bg-primary text-white p-8 md:p-12 text-center space-y-6 shadow-soft-lg">
+                <h3 className="text-2xl md:text-3xl font-bold">
+                    همکاری و سرمایه‌گذاری بر بستر فناوری بارمان
+                </h3>
+                <p className="text-white/80 max-w-2xl mx-auto text-sm md:text-base leading-7">
+                    ما زیرساختی منعطف و بومی ساخته‌ایم که آماده‌ی ورود به صنایع جدید است.
+                    اگر به دنبال شریک فناوری برای توسعه محصولات هوشمند هستید، با ما همراه شوید.
+                </p>
+                <div className="pt-4">
+                    <Link
+                        href="/intelligentautomation"
+                        className="inline-flex items-center justify-center gap-2 rounded-xl bg-white text-primary px-8 py-3 text-sm font-bold hover:bg-white/90 transition-colors shadow-lg"
+                    >
+                        فرصت‌های همکاری
+                        <ArrowLeft className="w-4 h-4" />
+                    </Link>
+                </div>
+            </div>
+        </section>
+    );
+}
+</file>
+
+<file path="components/home/tech-strip.tsx">
+"use client";
+
+import { useRef } from "react";
+import { gsap } from "gsap";
+import { useGSAP } from "@gsap/react";
+import
+{
+    Database, Server, Globe, Cpu, Layers, Code,
+    Smartphone, Cloud, Lock, BarChart
+} from "lucide-react";
+
+const technologies = [
+    { name: "Laravel", icon: Globe, desc: "هسته‌ی وب‌سرویس‌ها" },
+    { name: "C# .NET", icon: Code, desc: "توسعه‌ی صنعتی" },
+    { name: "Microcoding", icon: Cpu, desc: "کنترلرهای میدانی" },
+    { name: "Next.js", icon: Layers, desc: "فرانت‌اند مدرن" },
+    { name: "PostgreSQL", icon: Database, desc: "پایگاه داده" },
+    { name: "Docker", icon: Server, desc: "زیرساخت کانتینری" },
+    { name: "Redis", icon: Cloud, desc: "کش و پردازش سریع" },
+    { name: "IoT", icon: Smartphone, desc: "اینترنت اشیاء" },
+    { name: "Security", icon: Lock, desc: "امنیت داده" },
+    { name: "Analytics", icon: BarChart, desc: "هوش تجاری" },
+];
+
+export default function TechStrip ()
+{
+    const wrapperRef = useRef<HTMLDivElement>( null );
+
+    useGSAP( () =>
+    {
+        const wrapper = wrapperRef.current;
+        if ( !wrapper ) return;
+
+        // Create an infinite horizontal scroll
+        const totalWidth = wrapper.scrollWidth;
+        // We duplicate content to ensure seamless loop
+
+        gsap.to( wrapper, {
+            x: "-50%",
+            duration: 30,
+            ease: "none",
+            repeat: -1,
+        } );
+    }, { scope: wrapperRef } );
+
+    return (
+        <section className="py-8 border-y border-border/40 bg-secondary/20 overflow-hidden">
+            <div className="relative w-full max-w-[100vw]">
+                <div className="flex w-[200%] items-center" ref={ wrapperRef }>
+                    {/* First Set */ }
+                    <div className="flex w-1/2 justify-around px-4">
+                        { technologies.map( ( tech, i ) => (
+                            <TechCard key={ `t1-${ i }` } { ...tech } />
+                        ) ) }
+                    </div>
+                    {/* Duplicate Set for Loop */ }
+                    <div className="flex w-1/2 justify-around px-4">
+                        { technologies.map( ( tech, i ) => (
+                            <TechCard key={ `t2-${ i }` } { ...tech } />
+                        ) ) }
+                    </div>
+                </div>
+
+                {/* Fade Edges */ }
+                <div className="absolute inset-y-0 left-0 w-20 bg-gradient-to-r from-background to-transparent z-10" />
+                <div className="absolute inset-y-0 right-0 w-20 bg-gradient-to-l from-background to-transparent z-10" />
+            </div>
+        </section>
+    );
+}
+
+function TechCard ( { name, icon: Icon, desc }: { name: string, icon: any, desc: string; } )
+{
+    return (
+        <div className="flex flex-col items-center justify-center gap-2 min-w-[120px] p-4 rounded-xl hover:bg-white/50 transition-colors">
+            <div className="w-10 h-10 flex items-center justify-center rounded-lg bg-white shadow-sm border border-border text-primary">
+                <Icon size={ 20 } />
+            </div>
+            <div className="text-center">
+                <div className="text-xs font-bold text-foreground">{ name }</div>
+                <div className="text-[10px] text-muted-foreground">{ desc }</div>
+            </div>
+        </div>
+    );
+}
+</file>
+
+<file path="components/home/worlds-grid.tsx">
+import Image from "next/image";
+import { cn } from "@/lib/utils";
+
+type WorldItem = {
+    title: string;
+    size: "lg" | "md" | "sm";
+    image?: string; // In real app, these would be paths to SVGs/Images
+    className?: string;
+};
+
+const items: WorldItem[] = [
+    { title: "پلتفرم‌های دیجیتال", size: "lg", className: "bg-blue-50" },
+    { title: "صنعت ۴ و زیرساخت‌های هوشمند", size: "md", className: "bg-indigo-50" },
+    { title: "اتوماسیون کسب‌وکار", size: "sm", className: "bg-slate-50" },
+    { title: "سلامت دیجیتال و کلینیک‌های هوشمند", size: "sm", className: "bg-emerald-50" },
+    { title: "پایش و کنترل انرژی", size: "sm", className: "bg-amber-50" },
+    { title: "خانه و زندگی هوشمند", size: "sm", className: "bg-rose-50" },
+    { title: "داشبوردها و تصمیم‌سازی مبتنی بر داده", size: "md", className: "bg-cyan-50" },
+    { title: "فناوری ماژولار؛ سخت‌افزار + نرم‌افزار", size: "sm", className: "bg-violet-50" },
+];
+
+export default function WorldsGrid ()
+{
+    return (
+        <section className="container py-16 md:py-24">
+            <div className="text-center mb-12 space-y-3">
+                <span className="text-xs font-bold text-primary tracking-wide">
+                    جهان‌های فناوری بارمان
+                </span>
+                <h2 className="text-2xl md:text-4xl font-bold text-foreground">
+                    زیرساخت‌هایی که در آن نفس می‌کشیم
+                </h2>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 auto-rows-[180px]">
+                { items.map( ( item, i ) => (
+                    <div
+                        key={ i }
+                        className={ cn(
+                            "relative overflow-hidden rounded-3xl border border-border/50 p-6 transition-all hover:shadow-soft-lg hover:-translate-y-1 group",
+                            item.size === "lg" && "sm:col-span-2 lg:col-span-2 lg:row-span-2",
+                            item.size === "md" && "sm:col-span-2 lg:col-span-2",
+                            item.className
+                        ) }
+                    >
+                        <div className="relative z-10 h-full flex flex-col justify-end">
+                            <h3 className="text-lg font-bold text-foreground leading-snug group-hover:text-primary transition-colors">
+                                { item.title }
+                            </h3>
+                            <div className="w-8 h-1 bg-primary/20 mt-2 rounded-full group-hover:w-16 transition-all duration-500" />
+                        </div>
+
+                        {/* Abstract Decorative Circle */ }
+                        <div className="absolute -top-10 -left-10 w-40 h-40 bg-white/40 rounded-full blur-2xl transition-transform group-hover:scale-150 duration-700" />
+                    </div>
+                ) ) }
+            </div>
+        </section>
+    );
+}
+</file>
+
+<file path="components/layout/footer.tsx">
+import Link from "next/link";
+import { toPersianDigits } from "@/lib/persian-numbers";
+
+export default function Footer ()
+{
+    const currentYear = toPersianDigits( new Date().getFullYear() );
+
+    return (
+        <footer className="bg-secondary/30 border-t border-border mt-auto">
+            <div className="container py-12 md:py-16">
+                <div className="grid gap-10 md:grid-cols-3 text-sm">
+                    {/* Brand Column */ }
+                    <div className="space-y-4 text-right">
+                        <div className="flex items-center justify-end gap-2">
+                            <div className="leading-tight">
+                                <div className="text-base font-bold text-foreground">
+                                    بارمان محور اسپادانا
+                                </div>
+                                <div className="text-xs text-muted-foreground mt-1">
+                                    سامانه‌های بومی هوشمندسازی کسب‌وکار و صنعت
+                                </div>
+                            </div>
+                            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary text-white text-lg font-bold shadow-sm">
+                                B
+                            </div>
+                        </div>
+                        <p className="text-xs leading-7 text-muted-foreground max-w-sm ml-auto">
+                            توسعه سامانه‌های بومی پایش، کنترل و هوشمندسازی برای زیرساخت‌های
+                            حیاتی، جایگاه‌های CNG و کلینیک‌های سلامت و زیبایی؛ با تمرکز بر
+                            امنیت، پایداری و تصمیم‌سازی مبتنی بر داده.
+                        </p>
+                    </div>
+
+                    {/* Links Column */ }
+                    <div className="space-y-4 text-right">
+                        <h3 className="text-sm font-bold text-foreground">لینک‌های اصلی</h3>
+                        <ul className="space-y-2 text-xs text-muted-foreground">
+                            <li>
+                                <Link href="/" className="hover:text-primary transition-colors">صفحه اصلی</Link>
+                            </li>
+                            <li>
+                                <Link href="/cng-automation" className="hover:text-primary transition-colors">سامانه ICTS جایگاه‌های CNG</Link>
+                            </li>
+                            <li>
+                                <Link href="/clinicans" className="hover:text-primary transition-colors">پلتفرم Clinicans</Link>
+                            </li>
+                            <li>
+                                <Link href="/intelligentautomation" className="hover:text-primary transition-colors">راهکارهای هوشمندسازی صنعت ۴</Link>
+                            </li>
+                            <li>
+                                <Link href="/news" className="hover:text-primary transition-colors">اخبار و رویدادها</Link>
+                            </li>
+                            <li>
+                                <Link href="/contact-us" className="hover:text-primary transition-colors">تماس با ما</Link>
+                            </li>
+                        </ul>
+                    </div>
+
+                    {/* Contact Column */ }
+                    <div className="space-y-4 text-right">
+                        <h3 className="text-sm font-bold text-foreground">تماس و همکاری</h3>
+                        <p className="text-xs leading-7 text-muted-foreground">
+                            برای گفت‌وگو درباره استقرار سامانه ICTS، پلتفرم Clinicans یا طراحی
+                            راهکار اختصاصی هوشمندسازی، می‌توانید از طریق صفحه{ " " }
+                            <Link href="/contact-us" className="text-primary font-medium hover:underline">
+                                تماس با ما
+                            </Link>{ " " }
+                            درخواست خود را ثبت کنید.
+                        </p>
+                        <p className="text-[10px] text-muted-foreground/60 mt-4">
+                            اصفهان، شهرک علمی و تحقیقاتی، ساختمان شیخ‌بهایی
+                        </p>
+                    </div>
+                </div>
+
+                <div className="mt-12 border-t border-border/60 pt-6 flex flex-col md:flex-row items-center justify-between gap-4 text-[10px] text-muted-foreground">
+                    <p>© { currentYear } بارمان محور اسپادانا. تمامی حقوق محفوظ است.</p>
+                    <p>زیرساخت بومی برای پایش، کنترل و هوشمندسازی دارایی‌های حیاتی.</p>
+                </div>
+            </div>
+        </footer>
+    );
+}
+</file>
+
+<file path="components/layout/header.tsx">
+"use client";
+
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { useState, useEffect } from "react";
+import { cn } from "@/lib/utils";
+import { Menu, X, ChevronDown, ArrowLeft } from "lucide-react";
+
+type NavItem = {
+    label: string;
+    href: string;
+};
+
+const companyItems: NavItem[] = [
+    { label: "داستان بارمان محور اسپادانا", href: "/about/story" },
+    { label: "مأموریت ما", href: "/about/mission" },
+    { label: "ارزش‌های محوری", href: "/about/values" },
+    { label: "تیم راهبر", href: "/about/team" },
+    { label: "حاکمیت شرکتی", href: "/about/governance" },
+    { label: "منشور حرفه‌ای و کد اخلاقی", href: "/about/code-of-ethics" },
+    { label: "اکوسیستم همکاری", href: "/about/ecosystem" },
+];
+
+const mainNavItems: NavItem[] = [
+    { label: "سامانه هوشمند CNG", href: "/cng-automation" },
+    { label: "پلتفرم Clinicans", href: "/clinicans" },
+    { label: "هوشمندسازی صنعت ۴", href: "/intelligentautomation" },
+    { label: "اخبار", href: "/news" },
+    { label: "تماس با ما", href: "/contact-us" },
+];
+
+export default function Header ()
+{
+    const pathname = usePathname();
+    const [ mobileOpen, setMobileOpen ] = useState( false );
+    const [ companyOpen, setCompanyOpen ] = useState( false );
+    const [ scrolled, setScrolled ] = useState( false );
+
+    useEffect( () =>
+    {
+        const handleScroll = () => setScrolled( window.scrollY > 20 );
+        window.addEventListener( "scroll", handleScroll );
+        return () => window.removeEventListener( "scroll", handleScroll );
+    }, [] );
+
+    const isActive = ( href: string ) =>
+    {
+        if ( href === "/" ) return pathname === "/";
+        return pathname.startsWith( href );
+    };
+
+    return (
+        <header
+            className={ cn(
+                "fixed top-0 left-0 right-0 z-50 transition-all duration-300 border-b",
+                scrolled
+                    ? "bg-white/90 backdrop-blur-md border-border/60 py-3 shadow-sm"
+                    : "bg-transparent border-transparent py-5"
+            ) }
+        >
+            <div className="container flex items-center justify-between">
+                {/* Brand */ }
+                <Link href="/" className="flex items-center gap-3 z-50 group">
+                    <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary text-white text-lg font-bold shadow-soft-lg transition-transform group-hover:scale-105">
+                        B
+                    </div>
+                    <div className="hidden sm:block leading-tight">
+                        <div className="text-sm font-bold text-foreground">
+                            بارمان محور اسپادانا
+                        </div>
+                        <div className="text-[10px] text-muted-foreground">
+                            سامانه‌های بومی هوشمندسازی
+                        </div>
+                    </div>
+                </Link>
+
+                {/* Desktop Nav */ }
+                <nav className="hidden lg:flex items-center gap-1">
+                    {/* Dropdown */ }
+                    <div className="relative group/dropdown">
+                        <button
+                            onClick={ () => setCompanyOpen( !companyOpen ) }
+                            className={ cn(
+                                "flex items-center gap-1 px-3 py-2 text-sm font-medium rounded-lg transition-colors",
+                                companyOpen || pathname.startsWith( "/about" )
+                                    ? "text-primary bg-primary-soft"
+                                    : "text-muted-foreground hover:text-foreground hover:bg-secondary/50"
+                            ) }
+                        >
+                            معرفی بارمان
+                            <ChevronDown className="w-4 h-4" />
+                        </button>
+
+                        {/* Dropdown Menu */ }
+                        <div className="absolute top-full right-0 pt-2 opacity-0 invisible group-hover/dropdown:opacity-100 group-hover/dropdown:visible transition-all duration-200">
+                            <div className="w-64 p-2 bg-white border border-border/60 rounded-2xl shadow-soft-lg flex flex-col gap-1">
+                                { companyItems.map( ( item ) => (
+                                    <Link
+                                        key={ item.href }
+                                        href={ item.href }
+                                        className={ cn(
+                                            "text-xs px-3 py-2.5 rounded-lg transition-colors",
+                                            isActive( item.href )
+                                                ? "bg-primary-soft text-primary font-medium"
+                                                : "text-muted-foreground hover:bg-secondary hover:text-foreground"
+                                        ) }
+                                    >
+                                        { item.label }
+                                    </Link>
+                                ) ) }
+                            </div>
+                        </div>
+                    </div>
+
+                    {/* Main Items */ }
+                    { mainNavItems.map( ( item ) => (
+                        <Link
+                            key={ item.href }
+                            href={ item.href }
+                            className={ cn(
+                                "px-3 py-2 text-sm font-medium rounded-lg transition-colors relative",
+                                isActive( item.href )
+                                    ? "text-primary"
+                                    : "text-muted-foreground hover:text-foreground hover:bg-secondary/50"
+                            ) }
+                        >
+                            { item.label }
+                            { isActive( item.href ) && (
+                                <span className="absolute bottom-0 right-3 left-3 h-0.5 bg-primary rounded-full" />
+                            ) }
+                        </Link>
+                    ) ) }
+                </nav>
+
+                {/* CTA & Mobile Toggle */ }
+                <div className="flex items-center gap-3">
+                    <Link
+                        href="/intelligentautomation"
+                        className="hidden md:inline-flex items-center gap-2 rounded-full bg-primary px-5 py-2 text-xs font-medium text-white shadow-soft-lg hover:bg-primary/90 transition-all hover:shadow-xl hover:-translate-y-0.5"
+                    >
+                        شروع همکاری
+                        <ArrowLeft className="w-3 h-3" />
+                    </Link>
+
+                    <button
+                        onClick={ () => setMobileOpen( !mobileOpen ) }
+                        className="lg:hidden p-2 text-muted-foreground hover:text-foreground rounded-full hover:bg-secondary transition-colors"
+                    >
+                        { mobileOpen ? <X /> : <Menu /> }
+                    </button>
+                </div>
+            </div>
+
+            {/* Mobile Menu Overlay */ }
+            <div
+                className={ cn(
+                    "fixed inset-0 z-40 bg-background/95 backdrop-blur-sm lg:hidden transition-transform duration-300 ease-in-out pt-24 px-6 flex flex-col gap-6 overflow-y-auto",
+                    mobileOpen ? "translate-x-0" : "translate-x-full"
+                ) }
+            >
+                <div className="flex flex-col gap-2">
+                    <div className="text-xs font-semibold text-muted-foreground mb-2">
+                        معرفی بارمان
+                    </div>
+                    { companyItems.map( ( item ) => (
+                        <Link
+                            key={ item.href }
+                            href={ item.href }
+                            onClick={ () => setMobileOpen( false ) }
+                            className="text-sm p-3 rounded-xl bg-secondary/30 hover:bg-secondary text-foreground transition-colors"
+                        >
+                            { item.label }
+                        </Link>
+                    ) ) }
+                </div>
+
+                <div className="h-px bg-border/50" />
+
+                <div className="flex flex-col gap-2">
+                    <div className="text-xs font-semibold text-muted-foreground mb-2">
+                        دسترسی سریع
+                    </div>
+                    { mainNavItems.map( ( item ) => (
+                        <Link
+                            key={ item.href }
+                            href={ item.href }
+                            onClick={ () => setMobileOpen( false ) }
+                            className={ cn(
+                                "text-lg font-medium transition-colors",
+                                isActive( item.href ) ? "text-primary" : "text-foreground"
+                            ) }
+                        >
+                            { item.label }
+                        </Link>
+                    ) ) }
+                </div>
+
+                <Link
+                    href="/intelligentautomation"
+                    onClick={ () => setMobileOpen( false ) }
+                    className="mt-4 flex items-center justify-center gap-2 rounded-xl bg-primary p-4 text-sm font-bold text-white shadow-lg"
+                >
+                    شروع همکاری
+                    <ArrowLeft className="w-4 h-4" />
+                </Link>
+            </div>
+        </header>
+    );
+}
+</file>
+
+<file path="components/layout/root-chrome.tsx">
+"use client";
+
+import { usePathname } from "next/navigation";
+import Header from "@/components/layout/header";
+import Footer from "@/components/layout/footer";
+
+export default function RootChrome ( { children }: { children: React.ReactNode; } )
+{
+    const pathname = usePathname();
+
+    // Hide chrome on admin and auth routes
+    const isChromeHidden = pathname.startsWith( "/admin" ) || pathname.startsWith( "/sign-in" ) || pathname.startsWith( "/sign-up" );
+
+    if ( isChromeHidden )
+    {
+        return <>{ children }</>;
+    }
+
+    return (
+        <>
+            <Header />
+            <main className="flex-1 min-h-screen flex flex-col">{ children }</main>
+            <Footer />
+        </>
+    );
+}
+</file>
+
+<file path="lib/actions/contact.ts">
+"use server";
+
+import { z } from "zod";
+import { revalidatePath } from "next/cache";
+
+// Strict Zod Schema
+const ContactSchema = z.object({
+  fullName: z.string().min(2, "نام باید حداقل ۲ حرف باشد"),
+  email: z.string().email("ایمیل معتبر نیست"),
+  phone: z.string().min(10, "شماره تماس معتبر نیست").optional().or(z.literal("")),
+  subject: z.string().min(3, "موضوع پیام را وارد کنید"),
+  message: z.string().min(10, "متن پیام باید حداقل ۱۰ حرف باشد"),
+});
+
+export type ContactState = {
+  errors?: {
+    fullName?: string[];
+    email?: string[];
+    phone?: string[];
+    subject?: string[];
+    message?: string[];
+  };
+  message?: string;
+  success?: boolean;
+};
+
+export async function submitContactForm(prevState: ContactState, formData: FormData) {
+  // Simulate network delay for UX testing
+  await new Promise((resolve) => setTimeout(resolve, 1000));
+
+  const validatedFields = ContactSchema.safeParse({
+    fullName: formData.get("fullName"),
+    email: formData.get("email"),
+    phone: formData.get("phone"),
+    subject: formData.get("subject"),
+    message: formData.get("message"),
+  });
+
+  if (!validatedFields.success) {
+    return {
+      errors: validatedFields.error.flatten().fieldErrors,
+      message: "لطفاً خطاهای فرم را برطرف کنید.",
+      success: false,
+    };
+  }
+
+  // Database/Email logic would go here.
+  // For now, we simulate success.
+  console.log("Form Data Received:", validatedFields.data);
+
+  revalidatePath("/contact-us");
+  
+  return {
+    success: true,
+    message: "پیام شما با موفقیت ثبت شد. همکاران ما به‌زودی با شما تماس خواهند گرفت.",
+  };
+}
+</file>
+
+<file path="tailwind.config.ts">
+import type { Config } from "tailwindcss";
+
+const config: Config = {
+  content: [
+    "./pages/**/*.{js,ts,jsx,tsx,mdx}",
+    "./components/**/*.{js,ts,jsx,tsx,mdx}",
+    "./app/**/*.{js,ts,jsx,tsx,mdx}",
+  ],
+  theme: {
+    container: {
+      center: true,
+      padding: "2rem",
+      screens: {
+        "2xl": "1400px",
+      },
+    },
+    extend: {
+      fontFamily: {
+        sans: ["var(--font-vazir)", "sans-serif"],
+      },
+      colors: {
+        border: "hsl(var(--border))",
+        input: "hsl(var(--input))",
+        ring: "hsl(var(--ring))",
+        background: "hsl(var(--background))",
+        foreground: "hsl(var(--foreground))",
+        primary: {
+          DEFAULT: "hsl(var(--primary))",
+          foreground: "hsl(var(--primary-foreground))",
+        },
+        secondary: {
+          DEFAULT: "hsl(var(--secondary))",
+          foreground: "hsl(var(--secondary-foreground))",
+        },
+        destructive: {
+          DEFAULT: "hsl(var(--destructive))",
+          foreground: "hsl(var(--destructive-foreground))",
+        },
+        muted: {
+          DEFAULT: "hsl(var(--muted))",
+          foreground: "hsl(var(--muted-foreground))",
+        },
+        accent: {
+          DEFAULT: "hsl(var(--accent))",
+          foreground: "hsl(var(--accent-foreground))",
+        },
+        popover: {
+          DEFAULT: "hsl(var(--popover))",
+          foreground: "hsl(var(--popover-foreground))",
+        },
+        card: {
+          DEFAULT: "hsl(var(--card))",
+          foreground: "hsl(var(--card-foreground))",
+        },
+      },
+      borderRadius: {
+        lg: "var(--radius)",
+        md: "calc(var(--radius) - 2px)",
+        sm: "calc(var(--radius) - 4px)",
+      },
+    },
+  },
+  plugins: [],
+};
+export default config;
+</file>
+
+<file path=".gitignore">
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+</file>
+
+<file path="app/globals.css">
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%; /* Pure White */
+    --foreground: 215 15% 25%; /* Soft Dark Gray for text (not black) */
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 15% 25%;
+ 
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 15% 25%;
+ 
+    --primary: 212 96% 45%; /* Corporate Deep Blue #0466c8 */
+    --primary-foreground: 0 0% 100%;
+ 
+    --secondary: 210 20% 98%; /* Very subtle gray for sections */
+    --secondary-foreground: 215 15% 25%;
+ 
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215 16% 47%;
+ 
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+ 
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 212 96% 45%;
+ 
+    --radius: 0.5rem;
+  }
+}
+ 
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "ss01", "ss02"; /* Optimizing Vazirmatn rendering */
+  }
+  
+  /* Smooth selection color */
+  ::selection {
+    @apply bg-primary/10 text-primary;
+  }
+}
+
+/* Lenis Utilities */
+html.lenis, html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+</file>
+
+<file path="app/layout.tsx">
+import type { Metadata } from "next";
+import { Vazirmatn } from "next/font/google";
+import "./globals.css";
+import SmoothScroller from "@/components/providers/smooth-scroller";
+import RootChrome from "@/components/layout/root-chrome";
+import { cn } from "@/lib/utils";
+
+const vazirmatn = Vazirmatn( {
+  subsets: [ "arabic", "latin" ],
+  variable: "--font-vazir",
+  display: "swap",
+} );
+
+export const metadata: Metadata = {
+  title: {
+    template: "%s | بارمان محور اسپادانا",
+    default: "بارمان محور اسپادانا | هوشمندسازی کسب‌وکار و صنعت",
+  },
+  description: "شرکت بارمان محور اسپادانا؛ توسعه‌دهنده سامانه‌های بومی پایش، کنترل و هوشمندسازی برای زیرساخت‌های حیاتی، جایگاه‌های CNG و کلینیک‌های سلامت و زیبایی.",
+  metadataBase: new URL( "https://barman-mehvar.ir" ),
+};
+
+export default function RootLayout ( {
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}> )
+{
+  return (
+    <html lang="fa" dir="rtl">
+      <body
+        className={ cn(
+          "min-h-screen bg-background font-sans text-foreground antialiased selection:bg-primary/20 selection:text-primary",
+          vazirmatn.variable
+        ) }
+      >
+        <SmoothScroller>
+          <RootChrome>
+            { children }
+          </RootChrome>
+        </SmoothScroller>
+      </body>
+    </html>
+  );
+}
+</file>
+
+<file path="app/page.tsx">
+import HeroSection from "@/components/home/hero-section";
+import TechStrip from "@/components/home/tech-strip";
+import WorldsGrid from "@/components/home/worlds-grid";
+import ProductBands from "@/components/home/product-bands";
+
+export default function Home ()
+{
+  return (
+    <div className="flex flex-col min-h-screen">
+      <HeroSection />
+      <TechStrip />
+      <WorldsGrid />
+      <ProductBands />
+    </div>
+  );
+}
+</file>
+
+<file path="components/providers/smooth-scroller.tsx">
+"use client";
+
+import { useEffect } from "react";
+import Lenis from "lenis";
+import { gsap } from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+
+gsap.registerPlugin( ScrollTrigger );
+
+export default function SmoothScroller ( {
+    children,
+}: {
+    children: React.ReactNode;
+} )
+{
+    useEffect( () =>
+    {
+        const lenis = new Lenis( {
+            duration: 1.2,
+            easing: ( t: number ) => Math.min( 1, 1.001 - Math.pow( 2, -10 * t ) ),
+            orientation: "vertical",
+            gestureOrientation: "vertical",
+            smoothWheel: true,
+            wheelMultiplier: 1,
+            touchMultiplier: 2,
+        } );
+
+        lenis.on( "scroll", ScrollTrigger.update );
+
+        gsap.ticker.add( ( time: number ) =>
+        {
+            lenis.raf( time * 1000 );
+        } );
+
+        gsap.ticker.lagSmoothing( 0 );
+
+        return () =>
+        {
+            gsap.ticker.remove( lenis.raf );
+            lenis.destroy();
+        };
+    }, [] );
+
+    return <>{ children }</>;
+}
+</file>
+
+<file path="eslint.config.mjs">
+import { dirname } from "path";
+import { fileURLToPath } from "url";
+import { FlatCompat } from "@eslint/eslintrc";
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = dirname(__filename);
+
+const compat = new FlatCompat({
+  baseDirectory: __dirname,
+});
+
+const eslintConfig = [
+  ...compat.extends("next/core-web-vitals", "next/typescript"),
+  {
+    ignores: [
+      "node_modules/**",
+      ".next/**",
+      "out/**",
+      "build/**",
+      "next-env.d.ts",
+    ],
+  },
+];
+
+export default eslintConfig;
+</file>
+
+<file path="lib/persian-numbers.ts">
+export function toPersianDigits(n: number | string | undefined | null): string {
+  if (n === undefined || n === null) return "";
+  const farsiDigits = ["۰", "۱", "۲", "۳", "۴", "۵", "۶", "۷", "۸", "۹"];
+  return n
+    .toString()
+    .replace(/\d/g, (x) => farsiDigits[parseInt(x)]);
+}
+
+export function formatPrice(price: number): string {
+  return toPersianDigits(price.toLocaleString("en-US"));
+}
+</file>
+
+<file path="lib/utils.ts">
+import { type ClassValue, clsx } from "clsx";
+import { twMerge } from "tailwind-merge";
+
+export function cn(...inputs: ClassValue[]) {
+  return twMerge(clsx(inputs));
+}
+</file>
+
+<file path="next.config.ts">
+import type { NextConfig } from "next";
+
+const nextConfig: NextConfig = {
+  /* config options here */
+};
+
+export default nextConfig;
+</file>
+
+<file path="package.json">
+{
+  "name": "sitemax",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@clerk/nextjs": "latest",
+    "@gsap/react": "^2.1.2",
+    "@hookform/resolvers": "latest",
+    "clsx": "latest",
+    "gsap": "^3.14.2",
+    "lenis": "^1.3.17",
+    "lucide-react": "^0.562.0",
+    "motion": "latest",
+    "next": "15.5.9",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "react-hook-form": "latest",
+    "react-icons": "latest",
+    "tailwind-merge": "latest",
+    "zod": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "autoprefixer": "latest",
+    "eslint": "latest",
+    "eslint-config-next": "15.0.3",
+    "postcss": "latest",
+    "tailwindcss": "^3.4.15",
+    "typescript": "latest"
+  }
+}
+</file>
+
+<file path="postcss.config.mjs">
+export default {
+  plugins: {
+    tailwindcss: {},
+    autoprefixer: {},
+  },
+};
+</file>
+
+<file path="public/file.svg">
+<svg fill="none" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><path d="M14.5 13.5V5.41a1 1 0 0 0-.3-.7L9.8.29A1 1 0 0 0 9.08 0H1.5v13.5A2.5 2.5 0 0 0 4 16h8a2.5 2.5 0 0 0 2.5-2.5m-1.5 0v-7H8v-5H3v12a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1M9.5 5V2.12L12.38 5zM5.13 5h-.62v1.25h2.12V5zm-.62 3h7.12v1.25H4.5zm.62 3h-.62v1.25h7.12V11z" clip-rule="evenodd" fill="#666" fill-rule="evenodd"/></svg>
+</file>
+
+<file path="public/globe.svg">
+<svg fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><g clip-path="url(#a)"><path fill-rule="evenodd" clip-rule="evenodd" d="M10.27 14.1a6.5 6.5 0 0 0 3.67-3.45q-1.24.21-2.7.34-.31 1.83-.97 3.1M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16m.48-1.52a7 7 0 0 1-.96 0H7.5a4 4 0 0 1-.84-1.32q-.38-.89-.63-2.08a40 40 0 0 0 3.92 0q-.25 1.2-.63 2.08a4 4 0 0 1-.84 1.31zm2.94-4.76q1.66-.15 2.95-.43a7 7 0 0 0 0-2.58q-1.3-.27-2.95-.43a18 18 0 0 1 0 3.44m-1.27-3.54a17 17 0 0 1 0 3.64 39 39 0 0 1-4.3 0 17 17 0 0 1 0-3.64 39 39 0 0 1 4.3 0m1.1-1.17q1.45.13 2.69.34a6.5 6.5 0 0 0-3.67-3.44q.65 1.26.98 3.1M8.48 1.5l.01.02q.41.37.84 1.31.38.89.63 2.08a40 40 0 0 0-3.92 0q.25-1.2.63-2.08a4 4 0 0 1 .85-1.32 7 7 0 0 1 .96 0m-2.75.4a6.5 6.5 0 0 0-3.67 3.44 29 29 0 0 1 2.7-.34q.31-1.83.97-3.1M4.58 6.28q-1.66.16-2.95.43a7 7 0 0 0 0 2.58q1.3.27 2.95.43a18 18 0 0 1 0-3.44m.17 4.71q-1.45-.12-2.69-.34a6.5 6.5 0 0 0 3.67 3.44q-.65-1.27-.98-3.1" fill="#666"/></g><defs><clipPath id="a"><path fill="#fff" d="M0 0h16v16H0z"/></clipPath></defs></svg>
+</file>
+
+<file path="public/next.svg">
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 394 80"><path fill="#000" d="M262 0h68.5v12.7h-27.2v66.6h-13.6V12.7H262V0ZM149 0v12.7H94v20.4h44.3v12.6H94v21h55v12.6H80.5V0h68.7zm34.3 0h-17.8l63.8 79.4h17.9l-32-39.7 32-39.6h-17.9l-23 28.6-23-28.6zm18.3 56.7-9-11-27.1 33.7h17.8l18.3-22.7z"/><path fill="#000" d="M81 79.3 17 0H0v79.3h13.6V17l50.2 62.3H81Zm252.6-.4c-1 0-1.8-.4-2.5-1s-1.1-1.6-1.1-2.6.3-1.8 1-2.5 1.6-1 2.6-1 1.8.3 2.5 1a3.4 3.4 0 0 1 .6 4.3 3.7 3.7 0 0 1-3 1.8zm23.2-33.5h6v23.3c0 2.1-.4 4-1.3 5.5a9.1 9.1 0 0 1-3.8 3.5c-1.6.8-3.5 1.3-5.7 1.3-2 0-3.7-.4-5.3-1s-2.8-1.8-3.7-3.2c-.9-1.3-1.4-3-1.4-5h6c.1.8.3 1.6.7 2.2s1 1.2 1.6 1.5c.7.4 1.5.5 2.4.5 1 0 1.8-.2 2.4-.6a4 4 0 0 0 1.6-1.8c.3-.8.5-1.8.5-3V45.5zm30.9 9.1a4.4 4.4 0 0 0-2-3.3 7.5 7.5 0 0 0-4.3-1.1c-1.3 0-2.4.2-3.3.5-.9.4-1.6 1-2 1.6a3.5 3.5 0 0 0-.3 4c.3.5.7.9 1.3 1.2l1.8 1 2 .5 3.2.8c1.3.3 2.5.7 3.7 1.2a13 13 0 0 1 3.2 1.8 8.1 8.1 0 0 1 3 6.5c0 2-.5 3.7-1.5 5.1a10 10 0 0 1-4.4 3.5c-1.8.8-4.1 1.2-6.8 1.2-2.6 0-4.9-.4-6.8-1.2-2-.8-3.4-2-4.5-3.5a10 10 0 0 1-1.7-5.6h6a5 5 0 0 0 3.5 4.6c1 .4 2.2.6 3.4.6 1.3 0 2.5-.2 3.5-.6 1-.4 1.8-1 2.4-1.7a4 4 0 0 0 .8-2.4c0-.9-.2-1.6-.7-2.2a11 11 0 0 0-2.1-1.4l-3.2-1-3.8-1c-2.8-.7-5-1.7-6.6-3.2a7.2 7.2 0 0 1-2.4-5.7 8 8 0 0 1 1.7-5 10 10 0 0 1 4.3-3.5c2-.8 4-1.2 6.4-1.2 2.3 0 4.4.4 6.2 1.2 1.8.8 3.2 2 4.3 3.4 1 1.4 1.5 3 1.5 5h-5.8z"/></svg>
+</file>
+
+<file path="public/vercel.svg">
+<svg fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1155 1000"><path d="m577.3 0 577.4 1000H0z" fill="#fff"/></svg>
+</file>
+
+<file path="public/window.svg">
+<svg fill="none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"><path fill-rule="evenodd" clip-rule="evenodd" d="M1.5 2.5h13v10a1 1 0 0 1-1 1h-11a1 1 0 0 1-1-1zM0 1h16v11.5a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 0 12.5zm3.75 4.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5M7 4.75a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0m1.75.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5" fill="#666"/></svg>
+</file>
+
+<file path="README.md">
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+
+## Getting Started
+
+First, run the development server:
+
+```bash
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+
+## Learn More
+
+To learn more about Next.js, take a look at the following resources:
+
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+
+## Deploy on Vercel
+
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+</file>
+
+<file path="tsconfig.json">
+{
+  "compilerOptions": {
+    "target": "ES2017",
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    "incremental": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "paths": {
+      "@/*": ["./*"]
+    }
+  },
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
+  "exclude": ["node_modules"]
+}
+</file>
+
+</files>
