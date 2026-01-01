@@ -1,96 +1,111 @@
 "use client";
-import { useRef } from "react";
-import { gsap } from "gsap";
-import { useGSAP } from "@gsap/react";
+
+import { useEffect, useState } from "react";
 import
 {
-    Database,
-    Server,
-    Globe,
-    Cpu,
-    Layers,
-    Code,
-    Smartphone,
-    Cloud,
-    Lock,
-    BarChart,
-} from "lucide-react";
+    SiLaravel,
+    SiSharp,
+    SiNextdotjs,
+    SiDotnet,
+    SiPostgresql,
+    SiDocker,
+    SiRedis,
+} from "react-icons/si";
+import { LuCpu, LuGlobe } from "react-icons/lu"; // Fixed: LuBarChart exists
+import { BsBarChartLineFill } from "react-icons/bs";
 
-const technologies = [
-    { name: "Laravel", icon: Globe, desc: "هسته‌ی وب‌سرویس‌ها" },
-    { name: "C# .NET", icon: Code, desc: "توسعه‌ی صنعتی" },
-    { name: "Microcoding", icon: Cpu, desc: "کنترلرهای میدانی" },
-    { name: "Next.js", icon: Layers, desc: "فرانت‌اند مدرن" },
-    { name: "PostgreSQL", icon: Database, desc: "پایگاه داده" },
-    { name: "Docker", icon: Server, desc: "زیرساخت کانتینری" },
-    { name: "Redis", icon: Cloud, desc: "کش و پردازش سریع" },
-    { name: "IoT", icon: Smartphone, desc: "اینترنت اشیاء" },
-    { name: "Security", icon: Lock, desc: "امنیت داده" },
-    { name: "Analytics", icon: BarChart, desc: "هوش تجاری" },
-];
+// Tech stack with your original short descriptions and correct icons
+const techItems = [
+    { id: 1, label: "Laravel", description: "هسته‌ی وب‌سرویس‌ها", icon: SiLaravel },
+    { id: 2, label: "C# .NET", description: "توسعه‌ی صنعتی", icon: SiSharp },
+    { id: 3, label: "Microcoding", description: "کنترلرهای میدانی", icon: LuCpu },
+    { id: 4, label: "Next.js", description: "فرانت‌اند مدرن", icon: SiNextdotjs },
+    { id: 5, label: ".NET", description: "زیرساخت صنعتی", icon: SiDotnet },
+    { id: 6, label: "PostgreSQL", description: "پایگاه داده", icon: SiPostgresql },
+    { id: 7, label: "Docker", description: "زیرساخت کانتینری", icon: SiDocker },
+    { id: 8, label: "Redis", description: "کش و پردازش سریع", icon: SiRedis },
+    { id: 9, label: "IoT", description: "اینترنت اشیاء", icon: LuGlobe },
+    { id: 10, label: "Analytics", description: "هوش تجاری", icon: BsBarChartLineFill },
+] as const;
+
+const CARD_COUNT = 3;
+const BASE_INTERVAL_MS = 4800;
+const CARD_STAGGER_MS = 1200;
 
 export default function TechStrip ()
 {
-    const wrapperRef = useRef<HTMLDivElement>( null );
+    const [ cardIndices, setCardIndices ] = useState<number[]>( () =>
+        Array.from( { length: CARD_COUNT }, ( _, i ) => i )
+    );
 
-    useGSAP( () =>
+    useEffect( () =>
     {
-        const wrapper = wrapperRef.current;
-        if ( !wrapper ) return;
-
-        gsap.to( wrapper, {
-            x: "-50%",
-            duration: 30,
-            ease: "none",
-            repeat: -1,
+        const intervals = Array.from( { length: CARD_COUNT }, ( _, cardIdx ) =>
+        {
+            const delay = BASE_INTERVAL_MS + cardIdx * CARD_STAGGER_MS;
+            return setInterval( () =>
+            {
+                setCardIndices( ( prev ) =>
+                    prev.map( ( val, idx ) =>
+                        idx === cardIdx ? ( val + 1 ) % techItems.length : val
+                    )
+                );
+            }, delay );
         } );
-    }, { scope: wrapperRef } );
+
+        return () => intervals.forEach( clearInterval );
+    }, [] );
+
+    const visibleItems = cardIndices.map( ( idx ) => techItems[ idx ] );
 
     return (
-        <section className="py-8 border-y border-border/40 bg-secondary/20 overflow-hidden">
-            <div className="relative w-full max-w-[100vw]">
-                <div className="flex w-[200%] items-center" ref={ wrapperRef }>
-                    {/* First Set */ }
-                    <div className="flex w-1/2 justify-around px-4">
-                        { technologies.map( ( tech, i ) => (
-                            <TechCard key={ `t1-${ i }` } { ...tech } />
-                        ) ) }
-                    </div>
-                    {/* Duplicate Set for Loop */ }
-                    <div className="flex w-1/2 justify-around px-4">
-                        { technologies.map( ( tech, i ) => (
-                            <TechCard key={ `t2-${ i }` } { ...tech } />
-                        ) ) }
-                    </div>
+        <section className="border-y border-border/40 bg-secondary/20 py-10 md:py-14">
+            <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+                {/* Section Title */ }
+                <div className="mb-8 text-center">
+                    <h2 className="text-lg md:text-xl font-bold tracking-tight text-foreground">
+                        پشته‌ی فناوری بارمان
+                    </h2>
+                    <p className="mt-2 text-sm text-muted-foreground">
+                        ترکیبی از فناوری‌های مدرن و صنعتی برای هوشمندسازی پایدار و امن
+                    </p>
                 </div>
-                {/* Fade Edges */ }
-                <div className="absolute inset-y-0 left-0 w-20 bg-gradient-to-r from-background to-transparent z-10" />
-                <div className="absolute inset-y-0 right-0 w-20 bg-gradient-to-l from-background to-transparent z-10" />
+
+                {/* 3 Cards – Always horizontal row, shrinks naturally on mobile */ }
+                <div className="grid grid-cols-3 gap-3 md:gap-6">
+                    { visibleItems.map( ( item, cardIndex ) =>
+                    {
+                        const Icon = item.icon;
+                        const key = `${ cardIndex }-${ item.id }`;
+
+                        return (
+                            <div
+                                key={ key }
+                                className="flex h-full flex-col items-center justify-start rounded-[22px] bg-white px-3 py-5 text-center shadow-sm transition-all duration-300 hover:shadow-lg sm:px-5 sm:py-7"
+                                style={ {
+                                    background: "linear-gradient(white, white) padding-box, radial-gradient(circle at center, rgba(120,119,198,0.15) 0%, transparent 70%) border-box",
+                                    border: "1px solid transparent",
+                                } }
+                            >
+                                {/* Icon */ }
+                                <div className="mb-3 flex h-11 w-11 items-center justify-center rounded-2xl bg-slate-900 text-white shadow-md sm:h-12 sm:w-12">
+                                    <Icon className="h-5 w-5 sm:h-6 sm:w-6" />
+                                </div>
+
+                                {/* Label + Description */ }
+                                <div className="space-y-1.5">
+                                    <div className="text-xs font-bold text-foreground sm:text-sm">
+                                        { item.label }
+                                    </div>
+                                    <div className="text-[10px] leading-relaxed text-muted-foreground sm:text-xs">
+                                        { item.description }
+                                    </div>
+                                </div>
+                            </div>
+                        );
+                    } ) }
+                </div>
             </div>
         </section>
-    );
-}
-
-// Fixed: Proper TypeScript typing instead of `any`
-function TechCard ( {
-    name,
-    icon: Icon,
-    desc,
-}: {
-    name: string;
-    icon: React.ComponentType<{ size?: number; }>;
-    desc: string;
-} )
-{
-    return (
-        <div className="flex flex-col items-center justify-center gap-2 min-w-[120px] p-4 rounded-xl hover:bg-white/50 transition-colors">
-            <div className="w-10 h-10 flex items-center justify-center rounded-lg bg-white shadow-sm border border-border text-primary">
-                <Icon size={ 20 } />
-            </div>
-            <div className="text-center">
-                <div className="text-xs font-bold text-foreground">{ name }</div>
-                <div className="text-[10px] text-muted-foreground">{ desc }</div>
-            </div>
-        </div>
     );
 }
