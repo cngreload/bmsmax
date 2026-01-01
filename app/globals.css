@@ -2,40 +2,63 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Import Inter font from Google Fonts for Brain.fm */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
 @layer base {
   :root {
+    /* Your original theme colors (unchanged) */
     --background: 0 0% 100%; /* Pure White */
     --foreground: 215 15% 25%; /* Soft Dark Gray for text (not black) */
-
     --card: 0 0% 100%;
     --card-foreground: 215 15% 25%;
- 
     --popover: 0 0% 100%;
     --popover-foreground: 215 15% 25%;
- 
     --primary: 212 96% 45%; /* Corporate Deep Blue #0466c8 */
     --primary-foreground: 0 0% 100%;
- 
     --secondary: 210 20% 98%; /* Very subtle gray for sections */
     --secondary-foreground: 215 15% 25%;
- 
     --muted: 210 40% 96.1%;
     --muted-foreground: 215 16% 47%;
- 
     --accent: 210 40% 96.1%;
     --accent-foreground: 222.2 47.4% 11.2%;
- 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
-
     --border: 214.3 31.8% 91.4%;
     --input: 214.3 31.8% 91.4%;
     --ring: 212 96% 45%;
- 
     --radius: 0.5rem;
+
+    /* Brain.fm specific color variables (added) */
+    --brain-primary: 263 67% 42%; /* #4A25AA in HSL */
+    --brain-accent: 193 100% 50%; /* #00C2FF in HSL */
+    --brain-dark: 235 67% 7%; /* #0A0B1E in HSL */
+    --brain-light: 0 0% 100%;
+    --brain-muted: 235 7% 58%; /* #8B8D98 in HSL */
+  }
+
+  /* Dark theme for Brain.fm */
+  .brainfm-theme {
+    --background: 235 67% 7%; /* #0A0B1E */
+    --foreground: 0 0% 100%;
+    --card: 235 67% 9%;
+    --card-foreground: 0 0% 100%;
+    --popover: 235 67% 9%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 263 67% 42%; /* #4A25AA */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 235 67% 12%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 235 67% 15%;
+    --muted-foreground: 235 7% 58%; /* #8B8D98 */
+    --accent: 193 100% 50%; /* #00C2FF */
+    --accent-foreground: 235 67% 7%;
+    --border: 235 67% 15%;
+    --input: 235 67% 15%;
+    --ring: 263 67% 42%;
   }
 }
- 
+
 @layer base {
   * {
     @apply border-border;
@@ -45,13 +68,75 @@
     font-feature-settings: "ss01", "ss02"; /* Optimizing Vazirmatn rendering */
   }
   
-  /* Smooth selection color */
+  /* Smooth selection color (updated for Brain.fm compatibility) */
   ::selection {
     @apply bg-primary/10 text-primary;
   }
+
+  /* Brain.fm specific selection */
+  .brainfm-theme ::selection {
+    @apply bg-brain-primary/20 text-brain-accent;
+  }
 }
 
-/* Lenis Utilities */
+/* Brain.fm specific styles */
+.brain-gradient-text {
+  background: linear-gradient(90deg, #4A25AA 0%, #00C2FF 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Brain.fm glow effects */
+.glow-effect {
+  box-shadow: 0 0 20px rgba(0, 194, 255, 0.5);
+}
+
+.glow-effect-purple {
+  box-shadow: 0 0 20px rgba(74, 37, 170, 0.5);
+}
+
+/* Custom scrollbar for Brain.fm theme */
+.brainfm-theme ::-webkit-scrollbar {
+  width: 8px;
+}
+
+.brainfm-theme ::-webkit-scrollbar-track {
+  background: #0A0B1E;
+}
+
+.brainfm-theme ::-webkit-scrollbar-thumb {
+  background: #4A25AA;
+  border-radius: 4px;
+}
+
+.brainfm-theme ::-webkit-scrollbar-thumb:hover {
+  background: #00C2FF;
+}
+
+/* Responsive container adjustments for Brain.fm */
+@media (max-width: 640px) {
+  .brainfm-container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
+
+/* Brain.fm specific animations */
+@keyframes brain-pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.animate-brain-pulse {
+  animation: brain-pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Lenis Utilities (unchanged) */
 html.lenis, html.lenis body {
   height: auto;
 }
