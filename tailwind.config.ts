@@ -16,7 +16,8 @@ const config: Config = {
     },
     extend: {
       fontFamily: {
-        sans: ["Inter", "var(--font-vazir)", "sans-serif"],
+        sans: ["Inter", "var(--font-vazirmatn)", "var(--font-vazir)", "sans-serif"],
+        mono: ["ui-monospace", "SFMono-Regular", "Menlo", "monospace"], // Added
       },
       colors: {
         // Brain.fm specific colors
@@ -37,6 +38,24 @@ const config: Config = {
             800: "#1F2937",
             900: "#111827",
           }
+        },
+        // New BFM colors
+        bfm: {
+          bg: "#0D0C11",          // Exact dark background
+          text: "#D4D2EA",        // Text color
+          primary: "#00C2FF",
+          purple: "#932366",
+          card: "rgba(255, 255, 255, 0.05)",
+          border: "rgba(255, 255, 255, 0.1)",
+        },
+        // Industrial theme colors (added)
+        industrial: {
+          bg: "#030712",          // Darker, colder black
+          surface: "#111827",
+          cyan: "#06b6d4",        // Primary Tech
+          amber: "#f59e0b",       // Secondary Alert/Energy
+          text: "#e2e8f0",
+          muted: "#64748b",
         },
         // Original theme colors (kept for compatibility)
         border: "hsl(var(--border))",
@@ -82,12 +101,20 @@ const config: Config = {
         'brain-gradient': 'linear-gradient(135deg, #4A25AA 0%, #00C2FF 100%)',
         'brain-gradient-horizontal': 'linear-gradient(90deg, #4A25AA 0%, #00C2FF 100%)',
         'brain-gradient-vertical': 'linear-gradient(180deg, #4A25AA 0%, #00C2FF 100%)',
+        'gradient-glow': 'linear-gradient(180deg, rgba(255,255,255,0.15) 0%, transparent 100%)',
+        'grid-pattern': 'linear-gradient(to right, #1f2937 1px, transparent 1px), linear-gradient(to bottom, #1f2937 1px, transparent 1px)', // Added
+        'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))', // Added
       },
       animation: {
         'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
         'fade-in': 'fadeIn 0.5s ease-in-out',
         'slide-up': 'slideUp 0.3s ease-out',
         'slide-down': 'slideDown 0.3s ease-out',
+        'spin-slow': 'spin 20s linear infinite',
+        'scroll': 'scroll 40s linear infinite',
+        'fade-up': 'fade-up 1s ease-out forwards',
+        'scanline': 'scanline 8s linear infinite', // Added
+        'float': 'float 6s ease-in-out infinite', // Added
       },
       keyframes: {
         fadeIn: {
@@ -101,6 +128,22 @@ const config: Config = {
         slideDown: {
           '0%': { transform: 'translateY(-10px)', opacity: '0' },
           '100%': { transform: 'translateY(0)', opacity: '1' },
+        },
+        scroll: {
+          '0%': { transform: 'translateX(0)' },
+          '100%': { transform: 'translateX(calc(-50%))' },
+        },
+        'fade-up': {
+          '0%': { opacity: '0', transform: 'translateY(20px)' },
+          '100%': { opacity: '1', transform: 'translateY(0)' },
+        },
+        scanline: { // Added
+          '0%': { transform: 'translateY(-100%)' },
+          '100%': { transform: 'translateY(100%)' },
+        },
+        float: { // Added
+          '0%, 100%': { transform: 'translateY(0)' },
+          '50%': { transform: 'translateY(-20px)' },
         },
       },
       screens: {

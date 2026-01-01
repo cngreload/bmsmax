@@ -29,12 +29,25 @@
     --ring: 212 96% 45%;
     --radius: 0.5rem;
 
-    /* Brain.fm specific color variables (added) */
+    /* Brain.fm specific color variables */
     --brain-primary: 263 67% 42%; /* #4A25AA in HSL */
     --brain-accent: 193 100% 50%; /* #00C2FF in HSL */
     --brain-dark: 235 67% 7%; /* #0A0B1E in HSL */
     --brain-light: 0 0% 100%;
     --brain-muted: 235 7% 58%; /* #8B8D98 in HSL */
+    
+    /* BFM specific variables */
+    --bfm-bg: 240 10% 6%; /* #0D0C11 in HSL */
+    --bfm-text: 249 19% 84%; /* #D4D2EA in HSL */
+    --bfm-purple: 328 55% 37%; /* #932366 in HSL */
+    
+    /* Industrial theme variables (added) */
+    --industrial-bg: 222 47% 3%; /* #030712 in HSL */
+    --industrial-surface: 222 47% 13%; /* #111827 in HSL */
+    --industrial-cyan: 191 86% 43%; /* #06b6d4 in HSL */
+    --industrial-amber: 38 91% 50%; /* #f59e0b in HSL */
+    --industrial-text: 213 27% 84%; /* #e2e8f0 in HSL */
+    --industrial-muted: 215 20% 47%; /* #64748b in HSL */
   }
 
   /* Dark theme for Brain.fm */
@@ -57,6 +70,48 @@
     --input: 235 67% 15%;
     --ring: 263 67% 42%;
   }
+  
+  /* Alternative BFM theme */
+  .bfm-theme {
+    --background: 240 10% 6%; /* #0D0C11 */
+    --foreground: 249 19% 84%; /* #D4D2EA */
+    --card: 240 10% 8%;
+    --card-foreground: 249 19% 84%;
+    --popover: 240 10% 8%;
+    --popover-foreground: 249 19% 84%;
+    --primary: 193 100% 50%; /* #00C2FF */
+    --primary-foreground: 240 10% 6%;
+    --secondary: 240 10% 12%;
+    --secondary-foreground: 249 19% 84%;
+    --muted: 240 10% 15%;
+    --muted-foreground: 240 5% 65%;
+    --accent: 328 55% 37%; /* #932366 */
+    --accent-foreground: 249 19% 84%;
+    --border: 240 10% 20%;
+    --input: 240 10% 20%;
+    --ring: 193 100% 50%;
+  }
+  
+  /* Industrial theme (added) */
+  .industrial-theme {
+    --background: 222 47% 3%; /* #030712 */
+    --foreground: 213 27% 84%; /* #e2e8f0 */
+    --card: 222 47% 5%;
+    --card-foreground: 213 27% 84%;
+    --popover: 222 47% 5%;
+    --popover-foreground: 213 27% 84%;
+    --primary: 191 86% 43%; /* #06b6d4 */
+    --primary-foreground: 222 47% 3%;
+    --secondary: 222 47% 8%;
+    --secondary-foreground: 213 27% 84%;
+    --muted: 222 47% 10%;
+    --muted-foreground: 215 20% 47%; /* #64748b */
+    --accent: 38 91% 50%; /* #f59e0b */
+    --accent-foreground: 222 47% 3%;
+    --border: 222 47% 12%;
+    --input: 222 47% 12%;
+    --ring: 191 86% 43%;
+  }
 }
 
 @layer base {
@@ -68,7 +123,7 @@
     font-feature-settings: "ss01", "ss02"; /* Optimizing Vazirmatn rendering */
   }
   
-  /* Smooth selection color (updated for Brain.fm compatibility) */
+  /* Smooth selection color */
   ::selection {
     @apply bg-primary/10 text-primary;
   }
@@ -77,11 +132,45 @@
   .brainfm-theme ::selection {
     @apply bg-brain-primary/20 text-brain-accent;
   }
+  
+  /* BFM theme specific selection */
+  .bfm-theme ::selection {
+    @apply bg-bfm-primary/20 text-bfm-text;
+  }
+  
+  /* Industrial theme specific selection (added) */
+  .industrial-theme ::selection {
+    @apply bg-industrial-cyan/20 text-industrial-amber;
+  }
+  
+  /* Monospace font styling for industrial theme */
+  .industrial-theme code,
+  .industrial-theme pre,
+  .industrial-theme .mono {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    letter-spacing: -0.025em;
+  }
 }
 
 /* Brain.fm specific styles */
 .brain-gradient-text {
   background: linear-gradient(90deg, #4A25AA 0%, #00C2FF 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* BFM gradient text */
+.bfm-gradient-text {
+  background: linear-gradient(90deg, #932366 0%, #00C2FF 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Industrial gradient text (added) */
+.industrial-gradient-text {
+  background: linear-gradient(90deg, #06b6d4 0%, #f59e0b 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -94,6 +183,49 @@
 
 .glow-effect-purple {
   box-shadow: 0 0 20px rgba(74, 37, 170, 0.5);
+}
+
+/* BFM glow effects */
+.bfm-glow {
+  box-shadow: 0 0 20px rgba(0, 194, 255, 0.3);
+}
+
+.bfm-glow-purple {
+  box-shadow: 0 0 20px rgba(147, 35, 102, 0.3);
+}
+
+/* Industrial glow effects (added) */
+.industrial-glow {
+  box-shadow: 0 0 20px rgba(6, 182, 212, 0.4);
+}
+
+.industrial-glow-amber {
+  box-shadow: 0 0 20px rgba(245, 158, 11, 0.4);
+}
+
+/* Grid pattern for industrial theme (added) */
+.industrial-grid {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, #1f2937 1px, transparent 1px),
+    linear-gradient(to bottom, #1f2937 1px, transparent 1px);
+}
+
+/* Scanline effect (added) */
+.scanline {
+  position: relative;
+  overflow: hidden;
+}
+
+.scanline::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #06b6d4, transparent);
+  animation: scanline 8s linear infinite;
 }
 
 /* Custom scrollbar for Brain.fm theme */
@@ -114,9 +246,55 @@
   background: #00C2FF;
 }
 
-/* Responsive container adjustments for Brain.fm */
+/* Custom scrollbar for BFM theme */
+.bfm-theme ::-webkit-scrollbar {
+  width: 8px;
+}
+
+.bfm-theme ::-webkit-scrollbar-track {
+  background: #0D0C11;
+}
+
+.bfm-theme ::-webkit-scrollbar-thumb {
+  background: #932366;
+  border-radius: 4px;
+}
+
+.bfm-theme ::-webkit-scrollbar-thumb:hover {
+  background: #00C2FF;
+}
+
+/* Custom scrollbar for Industrial theme (added) */
+.industrial-theme ::-webkit-scrollbar {
+  width: 8px;
+}
+
+.industrial-theme ::-webkit-scrollbar-track {
+  background: #030712;
+}
+
+.industrial-theme ::-webkit-scrollbar-thumb {
+  background: #06b6d4;
+  border-radius: 4px;
+}
+
+.industrial-theme ::-webkit-scrollbar-thumb:hover {
+  background: #f59e0b;
+}
+
+/* Responsive container adjustments */
 @media (max-width: 640px) {
   .brainfm-container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  
+  .bfm-container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  
+  .industrial-container {
     padding-left: 1rem;
     padding-right: 1rem;
   }
@@ -134,6 +312,21 @@
 
 .animate-brain-pulse {
   animation: brain-pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* RTL scroll animation support */
+[dir="rtl"] .animate-scroll {
+  animation-direction: reverse;
+}
+
+/* Industrial scanline animation (added) */
+@keyframes scanline {
+  0% {
+    transform: translateY(-100%);
+  }
+  100% {
+    transform: translateY(100vh);
+  }
 }
 
 /* Lenis Utilities (unchanged) */
